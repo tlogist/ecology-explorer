@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Native Plants of Washington County, NY</title>
+<meta name="description" content="A visual guide to the 1,079 native plant species of Washington County, New York. Data from the New York Flora Atlas.">
+<style>
+  :root {
+    --green-dark: #1e3a2a;
+    --green: #2d6a4f;
+    --green-mid: #40916c;
+    --green-light: #95d5b2;
+    --cream: #f7f4ec;
+    --card: #ffffff;
+    --ink: #21302a;
+    --ink-soft: #5b6f64;
+    --accent: #c9842c;
+    --border: #e3ddcd;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+
+  header {
+    background: linear-gradient(160deg, var(--green-dark) 0%, var(--green) 70%, var(--green-mid) 100%);
+    color: #fff;
+    padding: 3.5rem 1.5rem 2.75rem;
+    text-align: center;
+  }
+  header .eyebrow {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 0.75rem;
+    color: var(--green-light);
+    margin-bottom: 0.75rem;
+  }
+  header h1 { font-size: clamp(1.8rem, 4.5vw, 3rem); font-weight: normal; margin-bottom: 0.6rem; }
+  header p.sub { color: #d4e9dd; max-width: 42rem; margin: 0 auto; font-size: 1.05rem; }
+  .stats {
+    display: flex; justify-content: center; gap: 2.5rem; flex-wrap: wrap;
+    margin-top: 1.8rem;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+  .stats div { text-align: center; }
+  .stats .num { font-size: 1.7rem; font-weight: 700; color: #fff; }
+  .stats .lbl { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--green-light); }
+
+  main { max-width: 1080px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h2 {
+    font-weight: normal; font-size: 1.5rem; color: var(--green-dark);
+    margin: 2.2rem 0 1rem; display: flex; align-items: baseline; gap: 0.6rem;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+    gap: 0.9rem;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.1rem 1.1rem 1rem;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease, border-color .12s;
+    position: relative;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 6px 18px rgba(30,58,42,.12); }
+  .card.active { border-color: var(--green); box-shadow: 0 0 0 2px var(--green); }
+  .card .icon { font-size: 1.9rem; line-height: 1; }
+  .card h3 { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 1rem; margin: 0.5rem 0 0.15rem; color: var(--green-dark); }
+  .card .count { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.8rem; color: var(--accent); font-weight: 700; }
+  .card p { font-size: 0.83rem; color: var(--ink-soft); margin-top: 0.4rem; }
+
+  .chart { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.3rem 1.5rem; }
+  .bar-row { display: grid; grid-template-columns: 175px 1fr 52px; align-items: center; gap: 0.7rem; margin: 0.45rem 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.85rem; }
+  .bar-row .name { text-align: right; color: var(--ink); cursor: pointer; }
+  .bar-row .name:hover { color: var(--green); text-decoration: underline; }
+  .bar-track { background: #eef2ea; border-radius: 99px; height: 18px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 99px; transition: width .7s cubic-bezier(.2,.7,.3,1); width: 0; }
+  .bar-row .val { font-weight: 700; color: var(--ink-soft); font-size: 0.8rem; }
+  @media (max-width: 560px) { .bar-row { grid-template-columns: 110px 1fr 44px; font-size: 0.75rem; } }
+
+  .controls { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: center; margin-bottom: 1.1rem; }
+  #search {
+    flex: 1; min-width: 230px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 0.95rem; padding: 0.65rem 1rem;
+    border: 1px solid var(--border); border-radius: 99px; background: var(--card); color: var(--ink);
+    outline: none;
+  }
+  #search:focus { border-color: var(--green-mid); box-shadow: 0 0 0 3px rgba(64,145,108,.15); }
+  .chip {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 0.82rem; padding: 0.4rem 0.9rem; border-radius: 99px;
+    background: var(--green); color: #fff; border: none; cursor: pointer; display: none;
+  }
+  .chip.show { display: inline-block; }
+  #resultCount { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.83rem; color: var(--ink-soft); }
+
+  .plant-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 0.7rem; }
+  .plant {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 0.8rem 0.95rem; text-decoration: none; color: inherit; display: block;
+    transition: border-color .12s, box-shadow .12s;
+  }
+  .plant:hover { border-color: var(--green-mid); box-shadow: 0 3px 10px rgba(30,58,42,.1); }
+  .plant .common { font-size: 0.98rem; color: var(--green-dark); }
+  .plant .sci { font-style: italic; font-size: 0.85rem; color: var(--ink-soft); }
+  .plant .meta { margin-top: 0.35rem; display: flex; gap: 0.4rem; flex-wrap: wrap; }
+  .tag {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.06em;
+    padding: 0.15rem 0.5rem; border-radius: 99px;
+  }
+  .tag.type { background: #e6f2ea; color: var(--green); }
+  .tag.fam { background: #f6efe2; color: var(--accent); }
+  #more { display: block; margin: 1.4rem auto 0; padding: 0.6rem 1.6rem; border-radius: 99px; border: 1px solid var(--green); background: none; color: var(--green); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 0.9rem; cursor: pointer; }
+  #more:hover { background: var(--green); color: #fff; }
+  .empty { text-align: center; color: var(--ink-soft); padding: 2rem 0; font-style: italic; }
+
+  footer {
+    border-top: 1px solid var(--border); padding: 1.8rem 1.25rem 2.5rem; text-align: center;
+    font-size: 0.85rem; color: var(--ink-soft);
+  }
+  footer a { color: var(--green); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Shushan &middot; Washington County &middot; New York</div>
+  <h1>Native Plants of Washington County</h1>
+  <p class="sub">A visual guide to every plant species documented as native to Washington County, New York &mdash; from towering white pines to floating duckweeds.</p>
+  <div class="stats">
+    <div><div class="num">__TOTAL__</div><div class="lbl">Native species</div></div>
+    <div><div class="num">__FAMILIES__</div><div class="lbl">Plant families</div></div>
+    <div><div class="num">__NCATS__</div><div class="lbl">Plant types</div></div>
+  </div>
+</header>
+
+<main>
+  <h2>Browse by plant type</h2>
+  <div class="cards" id="cards"></div>
+
+  <h2>How the flora breaks down</h2>
+  <div class="chart" id="chart"></div>
+
+  <h2>All species</h2>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search by common name, scientific name, or family&hellip;" autocomplete="off">
+    <button class="chip" id="clearChip"></button>
+    <span id="resultCount"></span>
+  </div>
+  <div class="plant-grid" id="plants"></div>
+  <div class="empty" id="empty" style="display:none">No plants match your search.</div>
+  <button id="more">Show more</button>
+</main>
+
+<footer>
+  Species data from the <a href="https://newyork.plantatlas.usf.edu/" target="_blank" rel="noopener">New York Flora Atlas</a> (New York Flora Association).
+  Each species links to its Atlas page.<br>
+  Plant-type groupings are approximate and assigned by family and genus for easy browsing.
+</footer>
+
+<script>
+const PLANTS = __DATA__;
+
+const CATS = {
+  'Trees':                    { icon:'🌳', color:'#2d6a4f', desc:'Maples, oaks, birches, hickories and other broadleaf canopy and understory trees.' },
+  'Conifers':                 { icon:'🌲', color:'#1b4332', desc:'Pines, spruces, firs, hemlock, cedar, larch and yew — the evergreens.' },
+  'Shrubs':                   { icon:'🫐', color:'#52796f', desc:'Blueberries, viburnums, dogwood shrubs, willows, roses and brambles.' },
+  'Wildflowers':              { icon:'🌼', color:'#c9842c', desc:'Herbaceous flowering plants, from spring ephemerals to fall asters.' },
+  'Grasses, Sedges & Rushes': { icon:'🌾', color:'#a3a847', desc:'Graminoids: true grasses, the huge Carex sedge clan, and rushes.' },
+  'Ferns & Allies':           { icon:'🌿', color:'#40916c', desc:'Ferns, horsetails, clubmosses, spikemosses and quillworts.' },
+  'Orchids':                  { icon:'🪻', color:'#9d4edd', desc:'Lady’s slippers, rein orchids and other wild native orchids.' },
+  'Aquatic Plants':           { icon:'🪷', color:'#4d96b5', desc:'Pondweeds, water-lilies, duckweeds, cattails and other water dwellers.' },
+  'Vines':                    { icon:'🍇', color:'#7b4f8e', desc:'Wild grapes, virgin’s bower, groundnut and other climbers.' }
+};
+const CAT_ORDER = Object.keys(CATS);
+const counts = {};
+PLANTS.forEach(p => counts[p.t] = (counts[p.t] || 0) + 1);
+const maxCount = Math.max(...Object.values(counts));
+
+let activeCat = null;
+let query = '';
+let shown = 60;
+const PAGE = 60;
+
+// --- category cards ---
+const cardsEl = document.getElementById('cards');
+CAT_ORDER.forEach(cat => {
+  const d = CATS[cat];
+  const el = document.createElement('div');
+  el.className = 'card';
+  el.dataset.cat = cat;
+  el.innerHTML = `<span class="icon">${d.icon}</span>
+    <h3>${cat}</h3>
+    <div class="count">${counts[cat]} species</div>
+    <p>${d.desc}</p>`;
+  el.addEventListener('click', () => setCategory(activeCat === cat ? null : cat));
+  cardsEl.appendChild(el);
+});
+
+// --- bar chart ---
+const chartEl = document.getElementById('chart');
+CAT_ORDER.slice().sort((a,b) => counts[b]-counts[a]).forEach(cat => {
+  const row = document.createElement('div');
+  row.className = 'bar-row';
+  row.innerHTML = `<span class="name">${CATS[cat].icon} ${cat}</span>
+    <div class="bar-track"><div class="bar-fill" style="background:${CATS[cat].color}" data-w="${(counts[cat]/maxCount*100).toFixed(1)}"></div></div>
+    <span class="val">${counts[cat]}</span>`;
+  row.querySelector('.name').addEventListener('click', () => setCategory(cat));
+  chartEl.appendChild(row);
+});
+requestAnimationFrame(() => requestAnimationFrame(() => {
+  document.querySelectorAll('.bar-fill').forEach(b => b.style.width = b.dataset.w + '%');
+}));
+
+// --- list ---
+const plantsEl = document.getElementById('plants');
+const emptyEl = document.getElementById('empty');
+const moreBtn = document.getElementById('more');
+const countEl = document.getElementById('resultCount');
+const chip = document.getElementById('clearChip');
+const searchEl = document.getElementById('search');
+
+function filtered() {
+  const q = query.toLowerCase();
+  return PLANTS.filter(p =>
+    (!activeCat || p.t === activeCat) &&
+    (!q || p.c.toLowerCase().includes(q) || p.s.toLowerCase().includes(q) || p.f.toLowerCase().includes(q))
+  );
+}
+
+function render() {
+  const list = filtered();
+  plantsEl.innerHTML = '';
+  list.slice(0, shown).forEach(p => {
+    const a = document.createElement('a');
+    a.className = 'plant';
+    a.href = 'https://newyork.plantatlas.usf.edu/Plant.aspx?id=' + p.i;
+    a.target = '_blank'; a.rel = 'noopener';
+    a.innerHTML = `<div class="common">${p.c || '(no common name)'}</div>
+      <div class="sci">${p.s}</div>
+      <div class="meta"><span class="tag type">${CATS[p.t].icon} ${p.t}</span><span class="tag fam">${p.f}</span></div>`;
+    plantsEl.appendChild(a);
+  });
+  emptyEl.style.display = list.length ? 'none' : 'block';
+  moreBtn.style.display = list.length > shown ? 'block' : 'none';
+  countEl.textContent = list.length === PLANTS.length
+    ? `Showing all ${PLANTS.length} species`
+    : `${list.length} species match`;
+  chip.textContent = activeCat ? `${CATS[activeCat].icon} ${activeCat} ✕` : '';
+  chip.classList.toggle('show', !!activeCat);
+  document.querySelectorAll('.card').forEach(c => c.classList.toggle('active', c.dataset.cat === activeCat));
+}
+
+function setCategory(cat) {
+  activeCat = cat;
+  shown = PAGE;
+  render();
+  if (cat) document.getElementById('search').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+searchEl.addEventListener('input', e => { query = e.target.value; shown = PAGE; render(); });
+chip.addEventListener('click', () => setCategory(null));
+moreBtn.addEventListener('click', () => { shown += PAGE; render(); });
+
+render();
+</script>
+</body>
+</html>

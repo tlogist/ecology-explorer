@@ -1,0 +1,8634 @@
+[
+{
+"status": "Accepted Name",
+"sci": "Abies balsamea",
+"common": "balsam fir",
+"family": "Pinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2090"
+},
+{
+"status": "Accepted Name",
+"sci": "Acalypha gracilens",
+"common": "slender three-seeded Mercury",
+"family": "Euphorbiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1370"
+},
+{
+"status": "Accepted Name",
+"sci": "Acalypha rhomboidea",
+"common": "common three-seeded Mercury",
+"family": "Euphorbiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1373"
+},
+{
+"status": "Accepted Name",
+"sci": "Acalypha virginica",
+"common": "Virginia three-seeded Mercury",
+"family": "Euphorbiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1361"
+},
+{
+"status": "Accepted Name",
+"sci": "Acer nigrum",
+"common": "black maple",
+"family": "Sapindaceae",
+"native": "Y",
+"url": "Plant.aspx?id=21"
+},
+{
+"status": "Accepted Name",
+"sci": "Acer pensylvanicum",
+"common": "striped maple",
+"family": "Sapindaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6606"
+},
+{
+"status": "Accepted Name",
+"sci": "Acer rubrum var. rubrum",
+"common": "common red maple",
+"family": "Sapindaceae",
+"native": "Y",
+"url": "Plant.aspx?id=31"
+},
+{
+"status": "Accepted Name",
+"sci": "Acer saccharinum",
+"common": "silver maple",
+"family": "Sapindaceae",
+"native": "Y",
+"url": "Plant.aspx?id=29"
+},
+{
+"status": "Accepted Name",
+"sci": "Acer saccharum",
+"common": "sugar maple",
+"family": "Sapindaceae",
+"native": "Y",
+"url": "Plant.aspx?id=25"
+},
+{
+"status": "Accepted Name",
+"sci": "Acer spicatum",
+"common": "mountain maple",
+"family": "Sapindaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6605"
+},
+{
+"status": "Accepted Name",
+"sci": "Achillea millefolium",
+"common": "common yarrow",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=181"
+},
+{
+"status": "Accepted Name",
+"sci": "Actaea pachypoda",
+"common": "white baneberry, doll\u2019s eyes",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2575"
+},
+{
+"status": "Accepted Name",
+"sci": "Actaea rubra",
+"common": "red baneberry",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2563"
+},
+{
+"status": "Accepted Name",
+"sci": "Adiantum pedatum",
+"common": "maidenhair fern",
+"family": "Pteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2546"
+},
+{
+"status": "Accepted Name",
+"sci": "Adlumia fungosa",
+"common": "Allegheny vine",
+"family": "Papaveraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1530"
+},
+{
+"status": "Accepted Name",
+"sci": "Agalinis paupercula",
+"common": "small-flowered agalinis",
+"family": "Orobanchaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2925"
+},
+{
+"status": "Accepted Name",
+"sci": "Agastache nepetoides",
+"common": "yellow giant hyssop, catnip giant hyssop",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6914"
+},
+{
+"status": "Accepted Name",
+"sci": "Ageratina altissima",
+"common": "common white snakeroot",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=516"
+},
+{
+"status": "Accepted Name",
+"sci": "Agrimonia gryposepala",
+"common": "common agrimony",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6492"
+},
+{
+"status": "Accepted Name",
+"sci": "Agrimonia pubescens",
+"common": "downy agrimony",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2801"
+},
+{
+"status": "Accepted Name",
+"sci": "Agrimonia striata",
+"common": "roadside agrimony",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2800"
+},
+{
+"status": "Accepted Name",
+"sci": "Agrostis hyemalis",
+"common": "southern tickle grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2234"
+},
+{
+"status": "Accepted Name",
+"sci": "Agrostis perennans",
+"common": "autumn bent",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2120"
+},
+{
+"status": "Accepted Name",
+"sci": "Agrostis scabra",
+"common": "northern tickle grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2301"
+},
+{
+"status": "Accepted Name",
+"sci": "Allium canadense var. canadense",
+"common": "Canada onion",
+"family": "Amaryllidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6688"
+},
+{
+"status": "Accepted Name",
+"sci": "Allium tricoccum",
+"common": "common wild leek",
+"family": "Amaryllidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1836"
+},
+{
+"status": "Accepted Name",
+"sci": "Alnus alnobetula ssp. crispa",
+"common": "green alder",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=546"
+},
+{
+"status": "Accepted Name",
+"sci": "Alnus incana ssp. rugosa",
+"common": "speckled alder",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=530"
+},
+{
+"status": "Accepted Name",
+"sci": "Alnus serrulata",
+"common": "smooth alder",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=540"
+},
+{
+"status": "Accepted Name",
+"sci": "Alopecurus aequalis var. aequalis",
+"common": "short-awned foxtail",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2166"
+},
+{
+"status": "Accepted Name",
+"sci": "Amaranthus hybridus ssp. hybridus",
+"common": "green amaranth",
+"family": "Amaranthaceae",
+"native": "Y",
+"url": "Plant.aspx?id=49"
+},
+{
+"status": "Accepted Name",
+"sci": "Amaranthus retroflexus",
+"common": "red-rooted amaranth",
+"family": "Amaranthaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6328"
+},
+{
+"status": "Accepted Name",
+"sci": "Amaranthus tuberculatus",
+"common": "rough-fruited water hemp",
+"family": "Amaranthaceae",
+"native": "Y",
+"url": "Plant.aspx?id=50"
+},
+{
+"status": "Accepted Name",
+"sci": "Amauropelta noveboracensis",
+"common": "New York fern",
+"family": "Thelypteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3029"
+},
+{
+"status": "Accepted Name",
+"sci": "Ambrosia artemisiifolia",
+"common": "common ragweed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=184"
+},
+{
+"status": "Accepted Name",
+"sci": "Ambrosia trifida",
+"common": "giant ragweed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=7071"
+},
+{
+"status": "Accepted Name",
+"sci": "Amelanchier bartramiana",
+"common": "mountain shadbush",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2796"
+},
+{
+"status": "Accepted Name",
+"sci": "Amelanchier canadensis var. canadensis",
+"common": "coastal shadbush",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2797"
+},
+{
+"status": "Accepted Name",
+"sci": "Amelanchier intermedia",
+"common": "intermediate shadbush",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2778"
+},
+{
+"status": "Accepted Name",
+"sci": "Amelanchier sanguinea",
+"common": "round-leaved shadbush",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2807"
+},
+{
+"status": "Accepted Name",
+"sci": "Amelanchier spicata",
+"common": "dwarf shadbush",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2806"
+},
+{
+"status": "Accepted Name",
+"sci": "Amphicarpaea bracteata",
+"common": "hog peanut",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6541"
+},
+{
+"status": "Accepted Name",
+"sci": "Anaphalis margaritacea",
+"common": "pearly everlasting",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=187"
+},
+{
+"status": "Accepted Name",
+"sci": "Anchistea virginica",
+"common": "Virginia chain fern",
+"family": "Blechnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=558"
+},
+{
+"status": "Accepted Name",
+"sci": "Andersonglossum boreale",
+"common": "northern wild comfrey, northern hound\u2019s tongue",
+"family": "Boraginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=564"
+},
+{
+"status": "Accepted Name",
+"sci": "Andromeda polifolia var. latifolia",
+"common": "bog rosemary",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1330"
+},
+{
+"status": "Accepted Name",
+"sci": "Andropogon gerardi",
+"common": "big bluestem",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2321"
+},
+{
+"status": "Accepted Name",
+"sci": "Anemone canadensis",
+"common": "Canada anemone",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2577"
+},
+{
+"status": "Accepted Name",
+"sci": "Anemone cylindrica",
+"common": "long-headed anemone",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2569"
+},
+{
+"status": "Accepted Name",
+"sci": "Anemone quinquefolia var. quinquefolia",
+"common": "wood anemone",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2580"
+},
+{
+"status": "Accepted Name",
+"sci": "Anemone virginiana",
+"common": "tall anemone, thimbleweed",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2582"
+},
+{
+"status": "Accepted Name",
+"sci": "Angelica atropurpurea",
+"common": "purple-stemmed angelica",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=107"
+},
+{
+"status": "Accepted Name",
+"sci": "Antennaria howellii ssp. canadensis",
+"common": "Canada pussytoes",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6947"
+},
+{
+"status": "Accepted Name",
+"sci": "Antennaria howellii ssp. neodioica",
+"common": "small pussytoes",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6948"
+},
+{
+"status": "Accepted Name",
+"sci": "Antennaria neglecta",
+"common": "field pussytoes",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=188"
+},
+{
+"status": "Accepted Name",
+"sci": "Antennaria parlinii ssp. fallax",
+"common": "deceitful pussytoes",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6949"
+},
+{
+"status": "Accepted Name",
+"sci": "Antennaria plantaginifolia",
+"common": "plantain-leaved pussytoes",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=201"
+},
+{
+"status": "Accepted Name",
+"sci": "Anthoxanthum nitens ssp. nitens",
+"common": "vanilla sweet grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2332"
+},
+{
+"status": "Accepted Name",
+"sci": "Aphyllon uniflorum",
+"common": "one-flowered broomrape",
+"family": "Orobanchaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2047"
+},
+{
+"status": "Accepted Name",
+"sci": "Apios americana",
+"common": "groundnut",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1398"
+},
+{
+"status": "Accepted Name",
+"sci": "Aplectrum hyemale",
+"common": "puttyroot, Adam and Eve",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2037"
+},
+{
+"status": "Accepted Name",
+"sci": "Apocynum androsaemifolium",
+"common": "spreading dogbane",
+"family": "Apocynaceae",
+"native": "Y",
+"url": "Plant.aspx?id=123"
+},
+{
+"status": "Accepted Name",
+"sci": "Apocynum cannabinum",
+"common": "Indian hemp",
+"family": "Apocynaceae",
+"native": "Y",
+"url": "Plant.aspx?id=122"
+},
+{
+"status": "Accepted Name",
+"sci": "Aquilegia canadensis",
+"common": "wild columbine, red columbine",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2583"
+},
+{
+"status": "Accepted Name",
+"sci": "Arabidopsis lyrata ssp. lyrata",
+"common": "lyre-leaved rock cress",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=615"
+},
+{
+"status": "Accepted Name",
+"sci": "Aralia hispida",
+"common": "bristly sarsaparilla",
+"family": "Araliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6617"
+},
+{
+"status": "Accepted Name",
+"sci": "Aralia nudicaulis",
+"common": "wild sarsaparilla",
+"family": "Araliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6616"
+},
+{
+"status": "Accepted Name",
+"sci": "Aralia racemosa",
+"common": "spikenard",
+"family": "Araliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6615"
+},
+{
+"status": "Accepted Name",
+"sci": "Arctostaphylos uva-ursi",
+"common": "bearberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1348"
+},
+{
+"status": "Accepted Name",
+"sci": "Arethusa bulbosa",
+"common": "dragon\u2019s mouth",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2036"
+},
+{
+"status": "Accepted Name",
+"sci": "Arisaema dracontium",
+"common": "green dragon",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=137"
+},
+{
+"status": "Accepted Name",
+"sci": "Arisaema stewardsonii",
+"common": "swamp Jack-in-the-pulpit",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=140"
+},
+{
+"status": "Accepted Name",
+"sci": "Arisaema triphyllum",
+"common": "common Jack-in-the-pulpit",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=135"
+},
+{
+"status": "Accepted Name",
+"sci": "Aristida dichotoma var. dichotoma",
+"common": "church mouse threeawn",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2310"
+},
+{
+"status": "Accepted Name",
+"sci": "Aronia arbutifolia",
+"common": "red chokeberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2706"
+},
+{
+"status": "Accepted Name",
+"sci": "Aronia melanocarpa",
+"common": "black chokeberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2722"
+},
+{
+"status": "Accepted Name",
+"sci": "Asarum canadense",
+"common": "wild ginger",
+"family": "Aristolochiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=147"
+},
+{
+"status": "Accepted Name",
+"sci": "Asclepias exaltata",
+"common": "forest milkweed",
+"family": "Apocynaceae",
+"native": "Y",
+"url": "Plant.aspx?id=166"
+},
+{
+"status": "Accepted Name",
+"sci": "Asclepias incarnata ssp. incarnata",
+"common": "western swamp milkweed",
+"family": "Apocynaceae",
+"native": "Y",
+"url": "Plant.aspx?id=165"
+},
+{
+"status": "Accepted Name",
+"sci": "Asclepias incarnata ssp. pulchra",
+"common": "eastern swamp milkweed",
+"family": "Apocynaceae",
+"native": "Y",
+"url": "Plant.aspx?id=161"
+},
+{
+"status": "Accepted Name",
+"sci": "Asclepias quadrifolia",
+"common": "four-leaved milkweed",
+"family": "Apocynaceae",
+"native": "Y",
+"url": "Plant.aspx?id=157"
+},
+{
+"status": "Accepted Name",
+"sci": "Asclepias syriaca",
+"common": "common milkweed",
+"family": "Apocynaceae",
+"native": "Y",
+"url": "Plant.aspx?id=153"
+},
+{
+"status": "Accepted Name",
+"sci": "Asclepias tuberosa",
+"common": "butterfly weed",
+"family": "Apocynaceae",
+"native": "Y",
+"url": "Plant.aspx?id=160"
+},
+{
+"status": "Accepted Name",
+"sci": "Asplenium platyneuron",
+"common": "ebony spleenwort",
+"family": "Aspleniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6267"
+},
+{
+"status": "Accepted Name",
+"sci": "Asplenium platyneuron \u00d7 A. rhizophyllum = A. \u00d7ebenoides",
+"common": "Scott\u2019s spleenwort",
+"family": "Aspleniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=169"
+},
+{
+"status": "Accepted Name",
+"sci": "Asplenium rhizophyllum",
+"common": "walking fern",
+"family": "Aspleniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=172"
+},
+{
+"status": "Accepted Name",
+"sci": "Asplenium ruta-muraria",
+"common": "wall rue",
+"family": "Aspleniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=168"
+},
+{
+"status": "Accepted Name",
+"sci": "Asplenium trichomanes ssp. trichomanes",
+"common": "diploid maidenhair spleenwort",
+"family": "Aspleniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=175"
+},
+{
+"status": "Accepted Name",
+"sci": "Athyrium angustum",
+"common": "northern lady fern",
+"family": "Athyriaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1269"
+},
+{
+"status": "Accepted Name",
+"sci": "Aureolaria pedicularia",
+"common": "fern-leaved false foxglove",
+"family": "Orobanchaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2927"
+},
+{
+"status": "Accepted Name",
+"sci": "Avenella flexuosa",
+"common": "common hair grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2380"
+},
+{
+"status": "Accepted Name",
+"sci": "Baptisia tinctoria",
+"common": "wild indigo",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1383"
+},
+{
+"status": "Accepted Name",
+"sci": "Bartonia virginica",
+"common": "Virginia screwstem",
+"family": "Gentianaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6652"
+},
+{
+"status": "Accepted Name",
+"sci": "Betula lenta",
+"common": "black birch",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=537"
+},
+{
+"status": "Accepted Name",
+"sci": "Betula papyrifera",
+"common": "paper birch",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6304"
+},
+{
+"status": "Accepted Name",
+"sci": "Betula populifolia",
+"common": "gray birch",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=551"
+},
+{
+"status": "Accepted Name",
+"sci": "Bidens beckii",
+"common": "Beck\u2019s water marigold",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=326"
+},
+{
+"status": "Accepted Name",
+"sci": "Bidens cernua",
+"common": "nodding beggar ticks",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=383"
+},
+{
+"status": "Accepted Name",
+"sci": "Bidens discoidea",
+"common": "few-bracted beggar ticks",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6964"
+},
+{
+"status": "Accepted Name",
+"sci": "Bidens frondosa",
+"common": "devil\u2019s beggar ticks",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6965"
+},
+{
+"status": "Accepted Name",
+"sci": "Bidens laevis",
+"common": "smooth beggar ticks",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6966"
+},
+{
+"status": "Accepted Name",
+"sci": "Bidens tripartita ssp. comosa",
+"common": "straw-stemmed beggar ticks",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=365"
+},
+{
+"status": "Accepted Name",
+"sci": "Bidens vulgata",
+"common": "tall beggar ticks",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=364"
+},
+{
+"status": "Accepted Name",
+"sci": "Blephilia ciliata",
+"common": "downy wood mint",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1706"
+},
+{
+"status": "Accepted Name",
+"sci": "Blephilia hirsuta",
+"common": "hairy wood mint",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1716"
+},
+{
+"status": "Accepted Name",
+"sci": "Boechera stricta",
+"common": "Drummond\u2019s rock cress",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6424"
+},
+{
+"status": "Accepted Name",
+"sci": "Boehmeria cylindrica",
+"common": "false nettle",
+"family": "Urticaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3051"
+},
+{
+"status": "Accepted Name",
+"sci": "Bolboschoenus fluviatilis",
+"common": "river bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1094"
+},
+{
+"status": "Accepted Name",
+"sci": "Borodinia canadensis",
+"common": "sicklepod",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=642"
+},
+{
+"status": "Accepted Name",
+"sci": "Borodinia laevigata",
+"common": "smooth rock cress",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=617"
+},
+{
+"status": "Accepted Name",
+"sci": "Borodinia missouriensis",
+"common": "green rock cress",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=632"
+},
+{
+"status": "Accepted Name",
+"sci": "Botrychium angustisegmentum",
+"common": "narrow triangle moonwort",
+"family": "Ophioglossaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1986"
+},
+{
+"status": "Accepted Name",
+"sci": "Botrychium dissectum",
+"common": "dissected grape fern",
+"family": "Ophioglossaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1982"
+},
+{
+"status": "Accepted Name",
+"sci": "Botrychium matricariifolium",
+"common": "daisy-leaved moonwort",
+"family": "Ophioglossaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1987"
+},
+{
+"status": "Accepted Name",
+"sci": "Botrychium multifidum",
+"common": "leathery grape fern",
+"family": "Ophioglossaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1984"
+},
+{
+"status": "Accepted Name",
+"sci": "Botrychium oneidense",
+"common": "Oneida grape fern, blunt-lobed grape fern",
+"family": "Ophioglossaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1983"
+},
+{
+"status": "Accepted Name",
+"sci": "Botrychium rugulosum",
+"common": "St. Lawrence grape fern",
+"family": "Ophioglossaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1981"
+},
+{
+"status": "Accepted Name",
+"sci": "Botrychium simplex",
+"common": "least moonwort",
+"family": "Ophioglossaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1980"
+},
+{
+"status": "Accepted Name",
+"sci": "Botrychium virginianum",
+"common": "rattlesnake fern",
+"family": "Ophioglossaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1985"
+},
+{
+"status": "Accepted Name",
+"sci": "Brachyelytrum aristosum",
+"common": "northern shorthusk",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2383"
+},
+{
+"status": "Accepted Name",
+"sci": "Brachyelytrum erectum",
+"common": "southern shorthusk",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2333"
+},
+{
+"status": "Accepted Name",
+"sci": "Brasenia schreberi",
+"common": "watershield",
+"family": "Cabombaceae",
+"native": "Y",
+"url": "Plant.aspx?id=652"
+},
+{
+"status": "Accepted Name",
+"sci": "Bromus ciliatus",
+"common": "fringed brome",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2325"
+},
+{
+"status": "Accepted Name",
+"sci": "Bromus kalmii",
+"common": "Kalm\u2019s brome",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2184"
+},
+{
+"status": "Accepted Name",
+"sci": "Bromus latiglumis",
+"common": "flanged brome",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6749"
+},
+{
+"status": "Accepted Name",
+"sci": "Bromus nottowayanus",
+"common": "satin brome",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7150"
+},
+{
+"status": "Accepted Name",
+"sci": "Bromus pubescens",
+"common": "Canada brome",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2190"
+},
+{
+"status": "Accepted Name",
+"sci": "Bulbostylis capillaris",
+"common": "tufted hair sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6789"
+},
+{
+"status": "Accepted Name",
+"sci": "Calamagrostis canadensis var. canadensis",
+"common": "Canada bluejoint grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2258"
+},
+{
+"status": "Accepted Name",
+"sci": "Calamagrostis stricta ssp. inexpansa",
+"common": "northern reed grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6654"
+},
+{
+"status": "Accepted Name",
+"sci": "Calla palustris",
+"common": "wild calla",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=134"
+},
+{
+"status": "Accepted Name",
+"sci": "Callitriche heterophylla ssp. heterophylla",
+"common": "large water starwort",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6932"
+},
+{
+"status": "Accepted Name",
+"sci": "Callitriche palustris",
+"common": "vernal water starwort",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=655"
+},
+{
+"status": "Accepted Name",
+"sci": "Calopogon tuberosus var. tuberosus",
+"common": "grass pink",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2035"
+},
+{
+"status": "Accepted Name",
+"sci": "Caltha palustris",
+"common": "marsh marigold",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2584"
+},
+{
+"status": "Accepted Name",
+"sci": "Calystegia sepium",
+"common": "hedge bindweed",
+"family": "Convolvulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=877"
+},
+{
+"status": "Accepted Name",
+"sci": "Campanula rotundifolia",
+"common": "harebell",
+"family": "Campanulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=674"
+},
+{
+"status": "Accepted Name",
+"sci": "Capnoides sempervirens",
+"common": "rock harlequin, pink corydalis",
+"family": "Papaveraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6290"
+},
+{
+"status": "Accepted Name",
+"sci": "Cardamine diphylla",
+"common": "two-leaved toothwort",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=619"
+},
+{
+"status": "Accepted Name",
+"sci": "Cardamine maxima",
+"common": "large toothwort",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=616"
+},
+{
+"status": "Accepted Name",
+"sci": "Cardamine parviflora",
+"common": "small-flowered bitter cress",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=602"
+},
+{
+"status": "Accepted Name",
+"sci": "Cardamine pensylvanica",
+"common": "Pennsylvania bitter cress",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6437"
+},
+{
+"status": "Accepted Name",
+"sci": "Cardamine pratensis",
+"common": "cuckoo flower",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=612"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex albicans",
+"common": "white-tinged sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1018"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex albursina",
+"common": "white bear sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1028"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex amphibola",
+"common": "ambiguous sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1001"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex annectens",
+"common": "yellow-fruited sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1099"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex appalachica",
+"common": "Appalachian sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1014"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex aquatilis",
+"common": "water sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1013"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex arctata",
+"common": "drooping wood sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1011"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex aurea",
+"common": "golden-fruited sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1027"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex backii",
+"common": "Back\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=939"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex baileyi",
+"common": "Bailey\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=940"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex barrattii",
+"common": "Barratt\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=941"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex bebbii",
+"common": "Bebb\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=942"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex blanda",
+"common": "common woodland sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=955"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex brevior",
+"common": "round-fruited sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=946"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex bromoides ssp. bromoides",
+"common": "brome-like sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6809"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex bushii",
+"common": "Bush\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=949"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex canescens ssp. canescens",
+"common": "typical hoary sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=945"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex canescens ssp. disjuncta",
+"common": "disjunct hoary sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7114"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex castanea",
+"common": "chestnut sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=947"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex cephaloidea",
+"common": "cluster-headed sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6808"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex cephalophora",
+"common": "oval-headed sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=966"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex communis var. communis",
+"common": "common sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=960"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex comosa",
+"common": "bristly sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=959"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex conoidea",
+"common": "field sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6807"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex crawfordii",
+"common": "Crawford\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=963"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex crinita var. crinita",
+"common": "common fringed sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=964"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex cristatella",
+"common": "crested sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=965"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex cryptolepis",
+"common": "small yellow sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=967"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex cumulata",
+"common": "clustered sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6805"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex debilis var. rudgei",
+"common": "Rudge\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=972"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex deweyana var. deweyana",
+"common": "Dewey\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=975"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex diandra",
+"common": "lesser-panicled sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=976"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex digitalis var. digitalis",
+"common": "slender woodland sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=970"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex disperma",
+"common": "soft-leaved sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=978"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex eburnea",
+"common": "bristle-leaved sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6804"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex echinata ssp. echinata",
+"common": "star sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=979"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex flava",
+"common": "large yellow sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=937"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex foenea",
+"common": "hay sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6803"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex folliculata",
+"common": "long sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=998"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex formosa",
+"common": "handsome sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1073"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex gracillima",
+"common": "graceful sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1166"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex granularis",
+"common": "limestone meadow sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1165"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex grayi",
+"common": "Gray\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6800"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex grisea",
+"common": "gray sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=994"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex gynandra",
+"common": "nodding sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1159"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex hirsutella",
+"common": "smooth-fruited hirsute sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1162"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex hirtifolia",
+"common": "pubescent sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1163"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex hitchcockiana",
+"common": "Hitchcock\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1185"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex hystericina",
+"common": "porcupine sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1172"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex interior",
+"common": "inland sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1173"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex intumescens",
+"common": "bladder sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1174"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex lacustris",
+"common": "lake sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1176"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex laevivaginata",
+"common": "smooth-sheathed sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1177"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex lasiocarpa ssp. americana",
+"common": "woolly-fruited sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=988"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex laxiculmis var. laxiculmis",
+"common": "spreading sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1178"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex laxiflora",
+"common": "loose-flowered sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1179"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex leptalea",
+"common": "bristle-stalked sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1182"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex leptonervia",
+"common": "northern woodland sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1183"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex lupuliformis",
+"common": "false hop sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1169"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex lupulina",
+"common": "hop sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1131"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex lurida",
+"common": "sallow sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1132"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex magellanica ssp. irrigua",
+"common": "bog sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=987"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex merritt-fernaldii",
+"common": "Fernald\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1134"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex molesta",
+"common": "troublesome sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1138"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex normalis",
+"common": "large straw sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1157"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex oligocarpa",
+"common": "few-fruited sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1129"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex ormostachya",
+"common": "northern red-based sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1146"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex pallescens",
+"common": "pale sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1147"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex peckii",
+"common": "Peck\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1149"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex pedunculata ssp. pedunculata",
+"common": "long-stalked sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1038"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex pensylvanica",
+"common": "Pennsylvania sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=999"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex plantaginea",
+"common": "plantain-leaved sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1151"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex platyphylla",
+"common": "broad-leaved sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1152"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex prairea",
+"common": "prairie sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1171"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex prasina",
+"common": "elegant drooping sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1155"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex projecta",
+"common": "necklace sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6795"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex radiata",
+"common": "narrow-leaved upland star sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1130"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex retroflexa",
+"common": "reflexed sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1192"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex retrorsa",
+"common": "backward-fruited sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1215"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex rosea",
+"common": "common upland star sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1217"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex rugosperma",
+"common": "wrinkle-seeded sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=985"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex scoparia",
+"common": "pointed broom sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1219"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex sparganioides",
+"common": "bur-reed sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1223"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex sprengelii",
+"common": "long-beaked sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1224"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex sterilis",
+"common": "dioecious sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1226"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex stipata var. stipata",
+"common": "awl-fruited sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1228"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex stricta",
+"common": "tussock sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1189"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex swanii",
+"common": "Swan\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1191"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex tenera",
+"common": "slender sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6791"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex tribuloides var. tribuloides",
+"common": "blunt broom sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1186"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex trichocarpa",
+"common": "hairy-fruited sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1211"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex trisperma",
+"common": "three-fruited sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1209"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex tuckermanii",
+"common": "Tuckerman\u2019s sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1208"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex typhina",
+"common": "cattail sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1207"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex umbellata",
+"common": "parasol sedge, umbelled sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1198"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex utriculata",
+"common": "bottle-shaped sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=986"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex vesicaria",
+"common": "lesser bladder sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1203"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex virescens",
+"common": "ribbed sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1201"
+},
+{
+"status": "Accepted Name",
+"sci": "Carex vulpinoidea",
+"common": "fox sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1199"
+},
+{
+"status": "Accepted Name",
+"sci": "Carpinus caroliniana ssp. virginiana",
+"common": "musclewood, ironwood, American hornbeam",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=542"
+},
+{
+"status": "Accepted Name",
+"sci": "Carya cordiformis",
+"common": "bitternut hickory",
+"family": "Juglandaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1636"
+},
+{
+"status": "Accepted Name",
+"sci": "Carya glabra",
+"common": "pignut hickory",
+"family": "Juglandaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6295"
+},
+{
+"status": "Accepted Name",
+"sci": "Carya ovata var. ovata",
+"common": "shagbark hickory",
+"family": "Juglandaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6296"
+},
+{
+"status": "Accepted Name",
+"sci": "Carya tomentosa",
+"common": "mockernut hickory",
+"family": "Juglandaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1634"
+},
+{
+"status": "Accepted Name",
+"sci": "Castanea dentata",
+"common": "American chestnut",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1509"
+},
+{
+"status": "Accepted Name",
+"sci": "Ceanothus americanus",
+"common": "New Jersey tea",
+"family": "Rhamnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2618"
+},
+{
+"status": "Accepted Name",
+"sci": "Ceanothus herbaceus",
+"common": "prairie redroot",
+"family": "Rhamnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2619"
+},
+{
+"status": "Accepted Name",
+"sci": "Celastrus scandens",
+"common": "American bittersweet",
+"family": "Celastraceae",
+"native": "Y",
+"url": "Plant.aspx?id=795"
+},
+{
+"status": "Accepted Name",
+"sci": "Cenchrus longispinus",
+"common": "long-spined sandbur",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2295"
+},
+{
+"status": "Accepted Name",
+"sci": "Cephalanthus occidentalis",
+"common": "buttonbush",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2841"
+},
+{
+"status": "Accepted Name",
+"sci": "Cerastium nutans var. nutans",
+"common": "nodding chickweed",
+"family": "Caryophyllaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6344"
+},
+{
+"status": "Accepted Name",
+"sci": "Ceratophyllum demersum",
+"common": "common coontail",
+"family": "Ceratophyllaceae",
+"native": "Y",
+"url": "Plant.aspx?id=798"
+},
+{
+"status": "Accepted Name",
+"sci": "Chamaedaphne calyculata",
+"common": "leatherleaf",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1349"
+},
+{
+"status": "Accepted Name",
+"sci": "Chamaelirium luteum",
+"common": "fairywand, devil\u2019s bit",
+"family": "Melanthiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1835"
+},
+{
+"status": "Accepted Name",
+"sci": "Chamaenerion angustifolium ssp. circumvagum",
+"common": "fireweed",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1973"
+},
+{
+"status": "Accepted Name",
+"sci": "Chelone glabra",
+"common": "white turtlehead",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2933"
+},
+{
+"status": "Accepted Name",
+"sci": "Chenopodiastrum simplex",
+"common": "maple-leaved goosefoot",
+"family": "Amaranthaceae",
+"native": "Y",
+"url": "Plant.aspx?id=801"
+},
+{
+"status": "Accepted Name",
+"sci": "Chimaphila maculata",
+"common": "spotted wintergreen",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1347"
+},
+{
+"status": "Accepted Name",
+"sci": "Chimaphila umbellata",
+"common": "pipsissewa",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1316"
+},
+{
+"status": "Accepted Name",
+"sci": "Chrysosplenium americanum",
+"common": "golden carpet",
+"family": "Saxifragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2901"
+},
+{
+"status": "Accepted Name",
+"sci": "Cicuta bulbifera",
+"common": "bulb-bearing water hemlock",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=76"
+},
+{
+"status": "Accepted Name",
+"sci": "Cicuta maculata var. maculata",
+"common": "spotted water hemlock",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6640"
+},
+{
+"status": "Accepted Name",
+"sci": "Cinna arundinacea",
+"common": "stout woodreed",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6736"
+},
+{
+"status": "Accepted Name",
+"sci": "Cinna latifolia",
+"common": "drooping woodreed",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2346"
+},
+{
+"status": "Accepted Name",
+"sci": "Circaea alpina ssp. alpina",
+"common": "dwarf enchanter\u2019s nightshade",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1955"
+},
+{
+"status": "Accepted Name",
+"sci": "Circaea alpina ssp. alpina \u00d7 C. canadensis = C. \u00d7sterilis",
+"common": "sterile enchanter\u2019s nightshade",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1963"
+},
+{
+"status": "Accepted Name",
+"sci": "Circaea canadensis",
+"common": "eastern enchanter\u2019s nightshade",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1962"
+},
+{
+"status": "Accepted Name",
+"sci": "Cirsium discolor",
+"common": "field thistle",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6976"
+},
+{
+"status": "Accepted Name",
+"sci": "Cirsium muticum",
+"common": "swamp thistle",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=217"
+},
+{
+"status": "Accepted Name",
+"sci": "Cirsium pumilum ssp. pumilum",
+"common": "pasture thistle",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=225"
+},
+{
+"status": "Accepted Name",
+"sci": "Cladium mariscoides",
+"common": "twig rush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1055"
+},
+{
+"status": "Accepted Name",
+"sci": "Claytonia caroliniana",
+"common": "Carolina spring beauty",
+"family": "Montiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2488"
+},
+{
+"status": "Accepted Name",
+"sci": "Claytonia virginica",
+"common": "eastern spring beauty",
+"family": "Montiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6346"
+},
+{
+"status": "Accepted Name",
+"sci": "Clematis occidentalis var. occidentalis",
+"common": "American purple clematis",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2585"
+},
+{
+"status": "Accepted Name",
+"sci": "Clematis virginiana",
+"common": "virgin\u2019s bower",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2559"
+},
+{
+"status": "Accepted Name",
+"sci": "Clintonia borealis",
+"common": "blue bead lily",
+"family": "Liliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1837"
+},
+{
+"status": "Accepted Name",
+"sci": "Coleataenia rigidula ssp. rigidula",
+"common": "red-topped panic grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2353"
+},
+{
+"status": "Accepted Name",
+"sci": "Collinsonia canadensis",
+"common": "stoneroot, horsebalm",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1680"
+},
+{
+"status": "Accepted Name",
+"sci": "Comandra umbellata ssp. umbellata",
+"common": "bastard toad flax",
+"family": "Santalaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6596"
+},
+{
+"status": "Accepted Name",
+"sci": "Comptonia peregrina",
+"common": "sweet fern",
+"family": "Myricaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1923"
+},
+{
+"status": "Accepted Name",
+"sci": "Conioselinum chinense",
+"common": "hemlock parsley",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=75"
+},
+{
+"status": "Accepted Name",
+"sci": "Coptis trifolia",
+"common": "goldthread",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2587"
+},
+{
+"status": "Accepted Name",
+"sci": "Corallorhiza maculata var. maculata",
+"common": "late spotted coralroot",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2026"
+},
+{
+"status": "Accepted Name",
+"sci": "Corallorhiza trifida",
+"common": "early coralroot",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2029"
+},
+{
+"status": "Accepted Name",
+"sci": "Cornus alternifolia",
+"common": "pagoda dogwood, alternate-leaved dogwood",
+"family": "Cornaceae",
+"native": "Y",
+"url": "Plant.aspx?id=888"
+},
+{
+"status": "Accepted Name",
+"sci": "Cornus amomum ssp. amomum",
+"common": "silky dogwood",
+"family": "Cornaceae",
+"native": "Y",
+"url": "Plant.aspx?id=893"
+},
+{
+"status": "Accepted Name",
+"sci": "Cornus canadensis",
+"common": "bunchberry",
+"family": "Cornaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6590"
+},
+{
+"status": "Accepted Name",
+"sci": "Cornus florida",
+"common": "flowering dogwood",
+"family": "Cornaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6591"
+},
+{
+"status": "Accepted Name",
+"sci": "Cornus racemosa",
+"common": "gray dogwood, red-panicled dogwood",
+"family": "Cornaceae",
+"native": "Y",
+"url": "Plant.aspx?id=895"
+},
+{
+"status": "Accepted Name",
+"sci": "Cornus rugosa",
+"common": "round-leaved dogwood",
+"family": "Cornaceae",
+"native": "Y",
+"url": "Plant.aspx?id=890"
+},
+{
+"status": "Accepted Name",
+"sci": "Cornus sericea",
+"common": "red-osier dogwood",
+"family": "Cornaceae",
+"native": "Y",
+"url": "Plant.aspx?id=891"
+},
+{
+"status": "Accepted Name",
+"sci": "Corydalis aurea ssp. aurea",
+"common": "golden corydalis",
+"family": "Papaveraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6289"
+},
+{
+"status": "Accepted Name",
+"sci": "Corylus americana",
+"common": "American hazelnut",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=543"
+},
+{
+"status": "Accepted Name",
+"sci": "Corylus cornuta ssp. cornuta",
+"common": "beaked hazelnut",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=544"
+},
+{
+"status": "Accepted Name",
+"sci": "Crataegus chrysocarpa var. chrysocarpa",
+"common": "common fireberry hawthorn",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2676"
+},
+{
+"status": "Accepted Name",
+"sci": "Crataegus coccinea var. pringlei",
+"common": "Pringle\u2019s hawthorn",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2770"
+},
+{
+"status": "Accepted Name",
+"sci": "Crataegus punctata",
+"common": "dotted hawthorn",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2771"
+},
+{
+"status": "Accepted Name",
+"sci": "Crataegus submollis",
+"common": "northern downy hawthorn",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2764"
+},
+{
+"status": "Accepted Name",
+"sci": "Crataegus succulenta var. succulenta",
+"common": "succulent hawthorn",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2793"
+},
+{
+"status": "Accepted Name",
+"sci": "Crocanthemum canadense",
+"common": "Canada frostweed, Canada rock rose",
+"family": "Cistaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6403"
+},
+{
+"status": "Accepted Name",
+"sci": "Cryptogramma stelleri",
+"common": "slender cliffbrake, Steller\u2019s cliffbrake",
+"family": "Pteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2549"
+},
+{
+"status": "Accepted Name",
+"sci": "Cryptotaenia canadensis",
+"common": "honewort",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=78"
+},
+{
+"status": "Accepted Name",
+"sci": "Cuphea viscosissima",
+"common": "clammy waxweed",
+"family": "Lythraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1891"
+},
+{
+"status": "Accepted Name",
+"sci": "Cuscuta cephalanthi",
+"common": "buttonbush dodder",
+"family": "Convolvulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=933"
+},
+{
+"status": "Accepted Name",
+"sci": "Cuscuta coryli",
+"common": "hazel dodder",
+"family": "Convolvulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=930"
+},
+{
+"status": "Accepted Name",
+"sci": "Cuscuta gronovii var. gronovii",
+"common": "common dodder",
+"family": "Convolvulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=928"
+},
+{
+"status": "Accepted Name",
+"sci": "Cyperus bipartitus",
+"common": "shining flat sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1056"
+},
+{
+"status": "Accepted Name",
+"sci": "Cyperus diandrus",
+"common": "umbrella flat sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6786"
+},
+{
+"status": "Accepted Name",
+"sci": "Cyperus esculentus var. leptostachyus",
+"common": "common yellow nut sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=984"
+},
+{
+"status": "Accepted Name",
+"sci": "Cyperus houghtonii",
+"common": "Houghton\u2019s flat sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1062"
+},
+{
+"status": "Accepted Name",
+"sci": "Cyperus lupulinus ssp. macilentus",
+"common": "eastern flat sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1066"
+},
+{
+"status": "Accepted Name",
+"sci": "Cyperus squarrosus",
+"common": "awned flat sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1070"
+},
+{
+"status": "Accepted Name",
+"sci": "Cyperus strigosus",
+"common": "false yellow nut sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1071"
+},
+{
+"status": "Accepted Name",
+"sci": "Cypripedium acaule",
+"common": "pink lady\u2019s slipper",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2021"
+},
+{
+"status": "Accepted Name",
+"sci": "Cypripedium parviflorum var. pubescens",
+"common": "large yellow lady\u2019s slipper",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1998"
+},
+{
+"status": "Accepted Name",
+"sci": "Cypripedium reginae",
+"common": "showy lady\u2019s slipper",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6665"
+},
+{
+"status": "Accepted Name",
+"sci": "Cystopteris bulbifera",
+"common": "bulblet fern",
+"family": "Cystopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1261"
+},
+{
+"status": "Accepted Name",
+"sci": "Cystopteris fragilis",
+"common": "fragile fern",
+"family": "Cystopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6262"
+},
+{
+"status": "Accepted Name",
+"sci": "Cystopteris tenuis",
+"common": "Mackay\u2019s fragile fern",
+"family": "Cystopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1254"
+},
+{
+"status": "Accepted Name",
+"sci": "Dactylorhiza viridis",
+"common": "long-bracted orchid, frog orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2033"
+},
+{
+"status": "Accepted Name",
+"sci": "Danthonia compressa",
+"common": "northern oat grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2382"
+},
+{
+"status": "Accepted Name",
+"sci": "Danthonia spicata",
+"common": "poverty grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2381"
+},
+{
+"status": "Accepted Name",
+"sci": "Dasiphora fruticosa",
+"common": "shrubby cinquefoil",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2705"
+},
+{
+"status": "Accepted Name",
+"sci": "Decodon verticillatus",
+"common": "water willow",
+"family": "Lythraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1893"
+},
+{
+"status": "Accepted Name",
+"sci": "Dendrolycopodium dendroideum",
+"common": "prickly tree clubmoss, northern tree clubmoss",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1881"
+},
+{
+"status": "Accepted Name",
+"sci": "Dendrolycopodium hickeyi",
+"common": "Hickey\u2019s tree clubmoss",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6255"
+},
+{
+"status": "Accepted Name",
+"sci": "Dendrolycopodium obscurum",
+"common": "flat-branched tree clubmoss",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7048"
+},
+{
+"status": "Accepted Name",
+"sci": "Dennstaedtia punctilobula",
+"common": "hay-scented fern",
+"family": "Dennstaedtiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1229"
+},
+{
+"status": "Accepted Name",
+"sci": "Deparia acrostichoides",
+"common": "silvery spleenwort",
+"family": "Athyriaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1245"
+},
+{
+"status": "Accepted Name",
+"sci": "Desmodium canadense",
+"common": "showy tick trefoil",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1486"
+},
+{
+"status": "Accepted Name",
+"sci": "Desmodium paniculatum",
+"common": "panicled tick trefoil",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1470"
+},
+{
+"status": "Accepted Name",
+"sci": "Desmodium perplexum",
+"common": "confusing tick trefoil",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1469"
+},
+{
+"status": "Accepted Name",
+"sci": "Desmodium rotundifolium",
+"common": "round-leaved tick trefoil",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1471"
+},
+{
+"status": "Accepted Name",
+"sci": "Dicentra canadensis",
+"common": "squirrel corn",
+"family": "Papaveraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1533"
+},
+{
+"status": "Accepted Name",
+"sci": "Dicentra cucullaria",
+"common": "Dutchman\u2019s breeches",
+"family": "Papaveraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1532"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium boreale",
+"common": "northern rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2132"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium clandestinum",
+"common": "deer-tongue rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2249"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium columbianum",
+"common": "District of Columbia rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2220"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium depauperatum",
+"common": "poverty rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2270"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium dichotomum ssp. dichotomum",
+"common": "forked rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2269"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium implicatum",
+"common": "long-hairy rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7214"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium lanuginosum",
+"common": "woolly rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7213"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium latifolium",
+"common": "broad-leaved rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2268"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium linearifolium",
+"common": "linear-leaved rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2265"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium oligosanthes ssp. scribnerianum",
+"common": "Scribner\u2019s rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2280"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium sphaerocarpon",
+"common": "round-fruited rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2253"
+},
+{
+"status": "Accepted Name",
+"sci": "Dichanthelium xanthophysum",
+"common": "strict rosette grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2201"
+},
+{
+"status": "Accepted Name",
+"sci": "Diervilla lonicera",
+"common": "bush honeysuckle",
+"family": "Caprifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=697"
+},
+{
+"status": "Accepted Name",
+"sci": "Diphasiastrum digitatum",
+"common": "southern ground cedar",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1880"
+},
+{
+"status": "Accepted Name",
+"sci": "Diphasiastrum digitatum \u00d7 D. tristachyum = D. \u00d7habereri",
+"common": "Haberer\u2019s ground cedar",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6251"
+},
+{
+"status": "Accepted Name",
+"sci": "Diphasiastrum tristachyum",
+"common": "blue ground cedar",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1877"
+},
+{
+"status": "Accepted Name",
+"sci": "Dirca palustris",
+"common": "eastern leatherwood, wicopy",
+"family": "Thymelaeaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3035"
+},
+{
+"status": "Accepted Name",
+"sci": "Doellingeria infirma",
+"common": "cornel-leaved white aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=505"
+},
+{
+"status": "Accepted Name",
+"sci": "Doellingeria umbellata var. umbellata",
+"common": "tall flat-topped white aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=424"
+},
+{
+"status": "Accepted Name",
+"sci": "Draba arabisans",
+"common": "rock whitlow grass",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=600"
+},
+{
+"status": "Accepted Name",
+"sci": "Draba glabella",
+"common": "smooth whitlow grass",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=592"
+},
+{
+"status": "Accepted Name",
+"sci": "Drosera rotundifolia",
+"common": "round-leaved sundew",
+"family": "Droseraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6379"
+},
+{
+"status": "Accepted Name",
+"sci": "Drymocallis arguta",
+"common": "tall cinquefoil",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6515"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris campyloptera",
+"common": "mountain wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1262"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris carthusiana",
+"common": "spinulose wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1252"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris carthusiana \u00d7 D. cristata = D. \u00d7uliginosa",
+"common": "marsh wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1248"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris carthusiana \u00d7 D. intermedia = D. \u00d7triploidea",
+"common": "triploid wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1246"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris celsa \u00d7 D. intermedia = D. \u00d7separabilis",
+"common": "evergreen log wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1257"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris clintoniana",
+"common": "Clinton\u2019s wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1250"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris clintoniana \u00d7 D. goldieana = D. \u00d7mickelii",
+"common": "Mickel\u2019s wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1267"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris clintoniana \u00d7 D. intermedia = D. \u00d7dowellii",
+"common": "Dowell\u2019s wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1247"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris clintoniana \u00d7 D. marginalis = D. \u00d7burgessii",
+"common": "Burgess\u2019s wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1244"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris cristata",
+"common": "crested wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1249"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris cristata \u00d7 D. intermedia = D. \u00d7boottii",
+"common": "Boott\u2019s wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1259"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris cristata \u00d7 D. marginalis = D. \u00d7slossoniae",
+"common": "Slosson\u2019s wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1270"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris goldieana",
+"common": "Goldie\u2019s wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1283"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris intermedia",
+"common": "evergreen wood fern, fancy wood fern, common wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1284"
+},
+{
+"status": "Accepted Name",
+"sci": "Dryopteris marginalis",
+"common": "marginal wood fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6270"
+},
+{
+"status": "Accepted Name",
+"sci": "Dulichium arundinaceum var. arundinaceum",
+"common": "three-way sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1072"
+},
+{
+"status": "Accepted Name",
+"sci": "Echinochloa muricata var. microstachya",
+"common": "short-awned American barnyard grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2284"
+},
+{
+"status": "Accepted Name",
+"sci": "Echinochloa muricata var. muricata",
+"common": "long-awned American barnyard grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2282"
+},
+{
+"status": "Accepted Name",
+"sci": "Echinocystis lobata",
+"common": "wild cucumber",
+"family": "Cucurbitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6406"
+},
+{
+"status": "Accepted Name",
+"sci": "Elatine minima",
+"common": "lesser waterwort",
+"family": "Elatinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1292"
+},
+{
+"status": "Accepted Name",
+"sci": "Eleocharis acicularis",
+"common": "needle spike rush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6779"
+},
+{
+"status": "Accepted Name",
+"sci": "Eleocharis elliptica",
+"common": "elliptic spike rush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1139"
+},
+{
+"status": "Accepted Name",
+"sci": "Eleocharis erythropoda",
+"common": "red-footed spike rush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1031"
+},
+{
+"status": "Accepted Name",
+"sci": "Eleocharis flavescens var. olivacea",
+"common": "olive-fruited spike rush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1083"
+},
+{
+"status": "Accepted Name",
+"sci": "Eleocharis intermedia",
+"common": "intermediate spike rush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6778"
+},
+{
+"status": "Accepted Name",
+"sci": "Eleocharis melanocarpa",
+"common": "black-fruited spike rush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6777"
+},
+{
+"status": "Accepted Name",
+"sci": "Eleocharis obtusa var. obtusa",
+"common": "blunt spike rush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6775"
+},
+{
+"status": "Accepted Name",
+"sci": "Eleocharis palustris",
+"common": "common spike rush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1034"
+},
+{
+"status": "Accepted Name",
+"sci": "Elodea canadensis",
+"common": "Canada waterweed",
+"family": "Hydrocharitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1600"
+},
+{
+"status": "Accepted Name",
+"sci": "Elymus canadensis var. canadensis",
+"common": "Canada wild rye",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2314"
+},
+{
+"status": "Accepted Name",
+"sci": "Elymus hystrix var. bigelovianus",
+"common": "Bigelow\u2019s bottlebrush grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2308"
+},
+{
+"status": "Accepted Name",
+"sci": "Elymus hystrix var. hystrix",
+"common": "bottlebrush grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2304"
+},
+{
+"status": "Accepted Name",
+"sci": "Elymus riparius",
+"common": "eastern riverbank wild rye",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2410"
+},
+{
+"status": "Accepted Name",
+"sci": "Elymus trachycaulus ssp. glaucus",
+"common": "blue-green wheat grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2387"
+},
+{
+"status": "Accepted Name",
+"sci": "Elymus trachycaulus ssp. trachycaulus",
+"common": "typical wheat grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2389"
+},
+{
+"status": "Accepted Name",
+"sci": "Elymus villosus var. villosus",
+"common": "downy wild rye",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2159"
+},
+{
+"status": "Accepted Name",
+"sci": "Elymus virginicus var. virginicus",
+"common": "Virginia wild rye",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2395"
+},
+{
+"status": "Accepted Name",
+"sci": "Elymus wiegandii",
+"common": "Wiegand\u2019s wild rye",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2393"
+},
+{
+"status": "Accepted Name",
+"sci": "Epifagus virginiana",
+"common": "beechdrops",
+"family": "Orobanchaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2050"
+},
+{
+"status": "Accepted Name",
+"sci": "Epigaea repens",
+"common": "trailing arbutus, mayflower",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1312"
+},
+{
+"status": "Accepted Name",
+"sci": "Epilobium ciliatum ssp. ciliatum",
+"common": "fringed willowherb",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1968"
+},
+{
+"status": "Accepted Name",
+"sci": "Epilobium coloratum",
+"common": "eastern willowherb",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1970"
+},
+{
+"status": "Accepted Name",
+"sci": "Epilobium leptophyllum",
+"common": "narrow-leaved willowherb",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1957"
+},
+{
+"status": "Accepted Name",
+"sci": "Epilobium strictum",
+"common": "downy willowherb",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1959"
+},
+{
+"status": "Accepted Name",
+"sci": "Equisetum arvense",
+"common": "field horsetail, common horsetail",
+"family": "Equisetaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6259"
+},
+{
+"status": "Accepted Name",
+"sci": "Equisetum fluviatile",
+"common": "river horsetail",
+"family": "Equisetaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1302"
+},
+{
+"status": "Accepted Name",
+"sci": "Equisetum hyemale ssp. affine",
+"common": "common scouring rush",
+"family": "Equisetaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1301"
+},
+{
+"status": "Accepted Name",
+"sci": "Equisetum palustre",
+"common": "marsh horsetail",
+"family": "Equisetaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1303"
+},
+{
+"status": "Accepted Name",
+"sci": "Equisetum scirpoides",
+"common": "dwarf scouring rush",
+"family": "Equisetaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1297"
+},
+{
+"status": "Accepted Name",
+"sci": "Equisetum sylvaticum",
+"common": "wood horsetail",
+"family": "Equisetaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1298"
+},
+{
+"status": "Accepted Name",
+"sci": "Equisetum variegatum ssp. variegatum",
+"common": "variegated scouring rush",
+"family": "Equisetaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6260"
+},
+{
+"status": "Accepted Name",
+"sci": "Eragrostis capillaris",
+"common": "lace love grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2404"
+},
+{
+"status": "Accepted Name",
+"sci": "Eragrostis frankii",
+"common": "sandbar love grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2406"
+},
+{
+"status": "Accepted Name",
+"sci": "Eragrostis pectinacea var. pectinacea",
+"common": "tufted love grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6655"
+},
+{
+"status": "Accepted Name",
+"sci": "Eragrostis spectabilis",
+"common": "purple love grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2402"
+},
+{
+"status": "Accepted Name",
+"sci": "Erigeron annuus",
+"common": "annual daisy fleabane",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=353"
+},
+{
+"status": "Accepted Name",
+"sci": "Erigeron canadensis var. canadensis",
+"common": "common horseweed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6978"
+},
+{
+"status": "Accepted Name",
+"sci": "Erigeron philadelphicus var. philadelphicus",
+"common": "Philadelphia fleabane",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6986"
+},
+{
+"status": "Accepted Name",
+"sci": "Erigeron pulchellus var. pulchellus",
+"common": "Robin\u2019s plantain",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6988"
+},
+{
+"status": "Accepted Name",
+"sci": "Erigeron strigosus",
+"common": "small daisy fleabane",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6989"
+},
+{
+"status": "Accepted Name",
+"sci": "Eriocaulon aquaticum",
+"common": "northern pipewort, northern hatpins",
+"family": "Eriocaulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1354"
+},
+{
+"status": "Accepted Name",
+"sci": "Eriophorum vaginatum",
+"common": "tussock cotton grass",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=996"
+},
+{
+"status": "Accepted Name",
+"sci": "Eriophorum virginicum",
+"common": "tawny cotton grass",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1046"
+},
+{
+"status": "Accepted Name",
+"sci": "Eriophorum viridicarinatum",
+"common": "green-keeled cotton grass",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1085"
+},
+{
+"status": "Accepted Name",
+"sci": "Erythronium albidum",
+"common": "white trout lily",
+"family": "Liliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1798"
+},
+{
+"status": "Accepted Name",
+"sci": "Erythronium americanum ssp. americanum",
+"common": "yellow trout lily",
+"family": "Liliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1797"
+},
+{
+"status": "Accepted Name",
+"sci": "Eupatorium perfoliatum",
+"common": "boneset",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=378"
+},
+{
+"status": "Accepted Name",
+"sci": "Euphorbia corollata",
+"common": "flowering spurge",
+"family": "Euphorbiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1379"
+},
+{
+"status": "Accepted Name",
+"sci": "Euphorbia glyptosperma",
+"common": "ridge-seeded spurge",
+"family": "Euphorbiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1358"
+},
+{
+"status": "Accepted Name",
+"sci": "Euphorbia maculata",
+"common": "spotted spurge",
+"family": "Euphorbiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1359"
+},
+{
+"status": "Accepted Name",
+"sci": "Euphorbia nutans",
+"common": "upright spurge",
+"family": "Euphorbiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6600"
+},
+{
+"status": "Accepted Name",
+"sci": "Euphorbia vermiculata",
+"common": "hairy spurge",
+"family": "Euphorbiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1380"
+},
+{
+"status": "Accepted Name",
+"sci": "Eurybia divaricata",
+"common": "white wood aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=507"
+},
+{
+"status": "Accepted Name",
+"sci": "Eurybia macrophylla",
+"common": "large-leaved aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=466"
+},
+{
+"status": "Accepted Name",
+"sci": "Euthamia caroliniana",
+"common": "slender flat-topped goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=307"
+},
+{
+"status": "Accepted Name",
+"sci": "Euthamia graminifolia",
+"common": "common flat-topped goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=306"
+},
+{
+"status": "Accepted Name",
+"sci": "Eutrochium fistulosum",
+"common": "hollow Joe Pye weed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=381"
+},
+{
+"status": "Accepted Name",
+"sci": "Eutrochium maculatum var. maculatum",
+"common": "spotted Joe Pye weed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6992"
+},
+{
+"status": "Accepted Name",
+"sci": "Eutrochium purpureum var. purpureum",
+"common": "purple Joe Pye weed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=513"
+},
+{
+"status": "Accepted Name",
+"sci": "Fagus grandifolia",
+"common": "American beech",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1517"
+},
+{
+"status": "Accepted Name",
+"sci": "Fallopia scandens",
+"common": "climbing false buckwheat",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2436"
+},
+{
+"status": "Accepted Name",
+"sci": "Festuca subverticillata",
+"common": "nodding fescue",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2230"
+},
+{
+"status": "Accepted Name",
+"sci": "Fimbristylis autumnalis",
+"common": "autumn fimbry",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1047"
+},
+{
+"status": "Accepted Name",
+"sci": "Floerkea proserpinacoides",
+"common": "false mermaid weed",
+"family": "Limnanthaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1862"
+},
+{
+"status": "Accepted Name",
+"sci": "Fragaria vesca ssp. americana",
+"common": "American woodland strawberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2692"
+},
+{
+"status": "Accepted Name",
+"sci": "Fragaria virginiana ssp. virginiana",
+"common": "common wild strawberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2685"
+},
+{
+"status": "Accepted Name",
+"sci": "Fraxinus americana",
+"common": "white ash",
+"family": "Oleaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1950"
+},
+{
+"status": "Accepted Name",
+"sci": "Fraxinus nigra",
+"common": "black ash",
+"family": "Oleaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6939"
+},
+{
+"status": "Accepted Name",
+"sci": "Fraxinus pennsylvanica",
+"common": "green ash",
+"family": "Oleaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1949"
+},
+{
+"status": "Accepted Name",
+"sci": "Galearis spectabilis",
+"common": "showy orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2000"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium aparine",
+"common": "cleavers",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2811"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium asprellum",
+"common": "rough bedstraw",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2817"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium boreale",
+"common": "northern bedstraw",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2825"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium circaezans",
+"common": "forest wild licorice",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6852"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium lanceolatum",
+"common": "lance-leaved wild licorice",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2839"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium obtusum ssp. obtusum",
+"common": "blunt-leaved bedstraw",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2812"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium palustre",
+"common": "marsh bedstraw",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2819"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium tinctorium",
+"common": "southern three-petaled bedstraw",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2831"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium trifidum ssp. trifidum",
+"common": "northern three-petaled bedstraw",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2833"
+},
+{
+"status": "Accepted Name",
+"sci": "Galium triflorum",
+"common": "sweet-scented bedstraw",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6875"
+},
+{
+"status": "Accepted Name",
+"sci": "Gaultheria hispidula",
+"common": "snowberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1317"
+},
+{
+"status": "Accepted Name",
+"sci": "Gaultheria procumbens",
+"common": "wintergreen, teaberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1310"
+},
+{
+"status": "Accepted Name",
+"sci": "Gaylussacia baccata",
+"common": "black huckleberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1307"
+},
+{
+"status": "Accepted Name",
+"sci": "Gentiana andrewsii var. andrewsii",
+"common": "Andrew\u2019s bottle gentian",
+"family": "Gentianaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1539"
+},
+{
+"status": "Accepted Name",
+"sci": "Gentiana clausa",
+"common": "meadow bottle gentian",
+"family": "Gentianaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1540"
+},
+{
+"status": "Accepted Name",
+"sci": "Gentianopsis crinita",
+"common": "common fringed gentian",
+"family": "Gentianaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6648"
+},
+{
+"status": "Accepted Name",
+"sci": "Geranium bicknellii",
+"common": "northern crane\u2019s bill",
+"family": "Geraniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6626"
+},
+{
+"status": "Accepted Name",
+"sci": "Geranium carolinianum",
+"common": "Carolina crane\u2019s bill",
+"family": "Geraniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6625"
+},
+{
+"status": "Accepted Name",
+"sci": "Geranium maculatum",
+"common": "wild geranium",
+"family": "Geraniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1551"
+},
+{
+"status": "Accepted Name",
+"sci": "Geranium robertianum",
+"common": "herb Robert",
+"family": "Geraniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6620"
+},
+{
+"status": "Accepted Name",
+"sci": "Geum aleppicum",
+"common": "yellow avens",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6509"
+},
+{
+"status": "Accepted Name",
+"sci": "Geum canadense",
+"common": "white avens",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2684"
+},
+{
+"status": "Accepted Name",
+"sci": "Geum fragarioides",
+"common": "barren strawberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2686"
+},
+{
+"status": "Accepted Name",
+"sci": "Geum laciniatum",
+"common": "rough avens",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2683"
+},
+{
+"status": "Accepted Name",
+"sci": "Geum rivale",
+"common": "purple avens, water avens",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2689"
+},
+{
+"status": "Accepted Name",
+"sci": "Geum virginianum",
+"common": "cream-colored avens",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6511"
+},
+{
+"status": "Accepted Name",
+"sci": "Glyceria acutiflora",
+"common": "creeping manna grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2125"
+},
+{
+"status": "Accepted Name",
+"sci": "Glyceria borealis",
+"common": "northern manna grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2135"
+},
+{
+"status": "Accepted Name",
+"sci": "Glyceria canadensis",
+"common": "rattlesnake manna grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2126"
+},
+{
+"status": "Accepted Name",
+"sci": "Glyceria grandis var. grandis",
+"common": "American manna grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2245"
+},
+{
+"status": "Accepted Name",
+"sci": "Glyceria melicaria",
+"common": "slender manna grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2244"
+},
+{
+"status": "Accepted Name",
+"sci": "Glyceria septentrionalis var. septentrionalis",
+"common": "floating manna grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2242"
+},
+{
+"status": "Accepted Name",
+"sci": "Glyceria striata",
+"common": "fowl manna grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2241"
+},
+{
+"status": "Accepted Name",
+"sci": "Goodyera pubescens",
+"common": "downy rattlesnake plantain",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2001"
+},
+{
+"status": "Accepted Name",
+"sci": "Goodyera tesselata",
+"common": "checkered rattlesnake plantain",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6664"
+},
+{
+"status": "Accepted Name",
+"sci": "Gratiola aurea",
+"common": "golden hedge hyssop",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2926"
+},
+{
+"status": "Accepted Name",
+"sci": "Gratiola neglecta",
+"common": "northern clammy hedge hyssop",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2931"
+},
+{
+"status": "Accepted Name",
+"sci": "Gymnocarpium dryopteris",
+"common": "oak fern",
+"family": "Cystopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1286"
+},
+{
+"status": "Accepted Name",
+"sci": "Hackelia virginiana",
+"common": "Virginia stickseed",
+"family": "Boraginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6901"
+},
+{
+"status": "Accepted Name",
+"sci": "Hamamelis virginiana",
+"common": "witch hazel",
+"family": "Hamamelidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1584"
+},
+{
+"status": "Accepted Name",
+"sci": "Hedeoma hispida",
+"common": "rough pennyroyal",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1715"
+},
+{
+"status": "Accepted Name",
+"sci": "Hedeoma pulegioides",
+"common": "American pennyroyal",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1689"
+},
+{
+"status": "Accepted Name",
+"sci": "Helenium autumnale",
+"common": "common sneezeweed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=314"
+},
+{
+"status": "Accepted Name",
+"sci": "Helianthus decapetalus",
+"common": "thin-leaved sunflower",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=309"
+},
+{
+"status": "Accepted Name",
+"sci": "Helianthus divaricatus",
+"common": "woodland sunflower",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=288"
+},
+{
+"status": "Accepted Name",
+"sci": "Heliopsis helianthoides ssp. helianthoides",
+"common": "smooth oxeye",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=299"
+},
+{
+"status": "Accepted Name",
+"sci": "Hepatica acutiloba",
+"common": "sharp-lobed hepatica",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2598"
+},
+{
+"status": "Accepted Name",
+"sci": "Hepatica americana",
+"common": "round-lobed hepatica",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2599"
+},
+{
+"status": "Accepted Name",
+"sci": "Heracleum maximum",
+"common": "cow parsnip",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=82"
+},
+{
+"status": "Accepted Name",
+"sci": "Heteranthera dubia",
+"common": "water star grass",
+"family": "Pontederiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2484"
+},
+{
+"status": "Accepted Name",
+"sci": "Heuchera americana var. americana",
+"common": "American alumroot",
+"family": "Saxifragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6490"
+},
+{
+"status": "Accepted Name",
+"sci": "Hieracium kalmii",
+"common": "Canada hawkweed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=319"
+},
+{
+"status": "Accepted Name",
+"sci": "Hieracium paniculatum",
+"common": "panicled hawkweed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=335"
+},
+{
+"status": "Accepted Name",
+"sci": "Hieracium scabrum",
+"common": "sticky hawkweed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=346"
+},
+{
+"status": "Accepted Name",
+"sci": "Hieracium venosum",
+"common": "rattlesnake hawkweed",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=339"
+},
+{
+"status": "Accepted Name",
+"sci": "Hippuris vulgaris",
+"common": "mare\u2019s tail",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1587"
+},
+{
+"status": "Accepted Name",
+"sci": "Homalosorus pycnocarpos",
+"common": "glade fern",
+"family": "Diplaziopsidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1253"
+},
+{
+"status": "Accepted Name",
+"sci": "Houstonia caerulea",
+"common": "common bluets, Quaker ladies",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2810"
+},
+{
+"status": "Accepted Name",
+"sci": "Houstonia longifolia",
+"common": "long-leaved bluets",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2816"
+},
+{
+"status": "Accepted Name",
+"sci": "Humulus lupulus var. lupuloides",
+"common": "northeastern hops",
+"family": "Cannabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7399"
+},
+{
+"status": "Accepted Name",
+"sci": "Huperzia lucidula",
+"common": "shining firmoss",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1888"
+},
+{
+"status": "Accepted Name",
+"sci": "Hydrocotyle americana",
+"common": "American marsh pennywort",
+"family": "Araliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=85"
+},
+{
+"status": "Accepted Name",
+"sci": "Hydrophyllum virginianum var. virginianum",
+"common": "Virginia waterleaf",
+"family": "Boraginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1606"
+},
+{
+"status": "Accepted Name",
+"sci": "Hylodesmum glutinosum",
+"common": "pointed-leaved tick trefoil",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1495"
+},
+{
+"status": "Accepted Name",
+"sci": "Hylodesmum nudiflorum",
+"common": "naked tick trefoil",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1481"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypericum ascyron ssp. pyramidatum",
+"common": "great St. John\u2019s wort",
+"family": "Hypericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=867"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypericum boreale",
+"common": "northern St. John\u2019s wort",
+"family": "Hypericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=864"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypericum ellipticum",
+"common": "pale St. John\u2019s wort",
+"family": "Hypericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=862"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypericum fraseri",
+"common": "Fraser\u2019s marsh St. John\u2019s wort",
+"family": "Hypericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=854"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypericum gentianoides",
+"common": "orange grass",
+"family": "Hypericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=861"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypericum majus",
+"common": "greater Canadian St. John\u2019s wort",
+"family": "Hypericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=858"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypericum mutilum ssp. mutilum",
+"common": "dwarf St. John\u2019s wort",
+"family": "Hypericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6366"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypericum punctatum",
+"common": "spotted St. John\u2019s wort",
+"family": "Hypericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=855"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypericum virginicum",
+"common": "Virginia marsh St. John\u2019s wort",
+"family": "Hypericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=853"
+},
+{
+"status": "Accepted Name",
+"sci": "Hypopitys monotropa",
+"common": "yellow pinesap",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1318"
+},
+{
+"status": "Accepted Name",
+"sci": "Ilex mucronata",
+"common": "mountain holly",
+"family": "Aquifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=128"
+},
+{
+"status": "Accepted Name",
+"sci": "Ilex verticillata",
+"common": "common winterberry",
+"family": "Aquifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=125"
+},
+{
+"status": "Accepted Name",
+"sci": "Impatiens capensis",
+"common": "spotted jewelweed, spotted touch-me-not",
+"family": "Balsaminaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6618"
+},
+{
+"status": "Accepted Name",
+"sci": "Impatiens pallida",
+"common": "pale jewelweed, pale touch-me-not",
+"family": "Balsaminaceae",
+"native": "Y",
+"url": "Plant.aspx?id=522"
+},
+{
+"status": "Accepted Name",
+"sci": "Iris versicolor",
+"common": "blue flag",
+"family": "Iridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1610"
+},
+{
+"status": "Accepted Name",
+"sci": "Isoetes echinospora ssp. muricata",
+"common": "spiny-spored quillwort",
+"family": "Isoetaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7049"
+},
+{
+"status": "Accepted Name",
+"sci": "Isoetes engelmannii",
+"common": "Engelmann\u2019s quillwort",
+"family": "Isoetaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7051"
+},
+{
+"status": "Accepted Name",
+"sci": "Isotria medeoloides",
+"common": "small whorled pogonia",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2003"
+},
+{
+"status": "Accepted Name",
+"sci": "Juglans cinerea",
+"common": "butternut",
+"family": "Juglandaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6297"
+},
+{
+"status": "Accepted Name",
+"sci": "Juglans nigra",
+"common": "black walnut",
+"family": "Juglandaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1631"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus acuminatus",
+"common": "sharp-fruited rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1650"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus articulatus",
+"common": "jointed rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1666"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus brachycarpus",
+"common": "short-fruited rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1668"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus brachycephalus",
+"common": "small-headed rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1669"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus bufonius",
+"common": "common toad rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1656"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus canadensis",
+"common": "Canada rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1658"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus dudleyi",
+"common": "Dudley\u2019s rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1645"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus effusus ssp. solutus",
+"common": "common soft rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1641"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus gerardi",
+"common": "black grass",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1662"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus nodosus",
+"common": "knotted rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1654"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus pelocarpus",
+"common": "brown-fruited rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1648"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus secundus",
+"common": "secund rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1665"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus tenuis",
+"common": "path rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1653"
+},
+{
+"status": "Accepted Name",
+"sci": "Juncus tweedyi",
+"common": "narrow-panicled rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1661"
+},
+{
+"status": "Accepted Name",
+"sci": "Juniperus communis var. depressa",
+"common": "American common juniper, ground juniper",
+"family": "Cupressaceae",
+"native": "Y",
+"url": "Plant.aspx?id=922"
+},
+{
+"status": "Accepted Name",
+"sci": "Juniperus virginiana var. virginiana",
+"common": "eastern red cedar",
+"family": "Cupressaceae",
+"native": "Y",
+"url": "Plant.aspx?id=926"
+},
+{
+"status": "Accepted Name",
+"sci": "Kalmia angustifolia var. angustifolia",
+"common": "sheep laurel, sheepkill",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1304"
+},
+{
+"status": "Accepted Name",
+"sci": "Kalmia latifolia",
+"common": "mountain laurel",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6474"
+},
+{
+"status": "Accepted Name",
+"sci": "Kalmia polifolia",
+"common": "bog laurel",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1326"
+},
+{
+"status": "Accepted Name",
+"sci": "Koeleria spicata",
+"common": "narrow oat grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2104"
+},
+{
+"status": "Accepted Name",
+"sci": "Krigia virginica",
+"common": "Virginia dwarf dandelion",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=345"
+},
+{
+"status": "Accepted Name",
+"sci": "Lactuca biennis",
+"common": "tall blue lettuce",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=7006"
+},
+{
+"status": "Accepted Name",
+"sci": "Lactuca canadensis",
+"common": "tall lettuce",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=400"
+},
+{
+"status": "Accepted Name",
+"sci": "Lactuca hirsuta",
+"common": "tall hairy lettuce",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=324"
+},
+{
+"status": "Accepted Name",
+"sci": "Laportea canadensis",
+"common": "wood nettle",
+"family": "Urticaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3055"
+},
+{
+"status": "Accepted Name",
+"sci": "Larix laricina",
+"common": "tamarack",
+"family": "Pinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2080"
+},
+{
+"status": "Accepted Name",
+"sci": "Lechea intermedia",
+"common": "large-podded pinweed",
+"family": "Cistaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6402"
+},
+{
+"status": "Accepted Name",
+"sci": "Lechea mucronata",
+"common": "hairy pinweed",
+"family": "Cistaceae",
+"native": "Y",
+"url": "Plant.aspx?id=845"
+},
+{
+"status": "Accepted Name",
+"sci": "Leersia oryzoides",
+"common": "rice cut grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2250"
+},
+{
+"status": "Accepted Name",
+"sci": "Leersia virginica",
+"common": "white cut grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2235"
+},
+{
+"status": "Accepted Name",
+"sci": "Lemna minor",
+"common": "common duckweed",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=1780"
+},
+{
+"status": "Accepted Name",
+"sci": "Lemna trisulca",
+"common": "star duckweed",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=1782"
+},
+{
+"status": "Accepted Name",
+"sci": "Lespedeza capitata",
+"common": "round-headed bush clover",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1421"
+},
+{
+"status": "Accepted Name",
+"sci": "Lespedeza hirta ssp. hirta",
+"common": "hairy bush clover",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1406"
+},
+{
+"status": "Accepted Name",
+"sci": "Lespedeza procumbens",
+"common": "trailing bush clover",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1420"
+},
+{
+"status": "Accepted Name",
+"sci": "Lespedeza procumbens \u00d7 L. virginica = L. \u00d7brittonii",
+"common": "Britton\u2019s bush clover",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1460"
+},
+{
+"status": "Accepted Name",
+"sci": "Lespedeza repens",
+"common": "creeping bush clover",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1416"
+},
+{
+"status": "Accepted Name",
+"sci": "Lespedeza stuevei",
+"common": "Stuve\u2019s bush clover",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1427"
+},
+{
+"status": "Accepted Name",
+"sci": "Lespedeza violacea",
+"common": "wand-like bush clover",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1424"
+},
+{
+"status": "Accepted Name",
+"sci": "Lilium canadense",
+"common": "Canada lily",
+"family": "Liliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1846"
+},
+{
+"status": "Accepted Name",
+"sci": "Lilium philadelphicum",
+"common": "wood lily",
+"family": "Liliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6683"
+},
+{
+"status": "Accepted Name",
+"sci": "Lindera benzoin",
+"common": "spicebush",
+"family": "Lauraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6275"
+},
+{
+"status": "Accepted Name",
+"sci": "Lindernia dubia var. dubia",
+"common": "short-stalked false pimpernel",
+"family": "Linderniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6826"
+},
+{
+"status": "Accepted Name",
+"sci": "Linnaea borealis ssp. longiflora",
+"common": "twinflower",
+"family": "Caprifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=707"
+},
+{
+"status": "Accepted Name",
+"sci": "Linum sulcatum",
+"common": "grooved yellow flax",
+"family": "Linaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1865"
+},
+{
+"status": "Accepted Name",
+"sci": "Linum virginianum",
+"common": "slender yellow flax",
+"family": "Linaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1863"
+},
+{
+"status": "Accepted Name",
+"sci": "Liparis liliifolia",
+"common": "lily-leaved twayblade",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2046"
+},
+{
+"status": "Accepted Name",
+"sci": "Liparis loeselii",
+"common": "Loesel\u2019s twayblade",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2005"
+},
+{
+"status": "Accepted Name",
+"sci": "Liriodendron tulipifera",
+"common": "tulip tree, tulip poplar, yellow poplar",
+"family": "Magnoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1898"
+},
+{
+"status": "Accepted Name",
+"sci": "Lobelia cardinalis",
+"common": "cardinal flower",
+"family": "Campanulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=667"
+},
+{
+"status": "Accepted Name",
+"sci": "Lobelia inflata",
+"common": "Indian tobacco",
+"family": "Campanulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=665"
+},
+{
+"status": "Accepted Name",
+"sci": "Lobelia kalmii",
+"common": "Kalm\u2019s lobelia",
+"family": "Campanulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=664"
+},
+{
+"status": "Accepted Name",
+"sci": "Lobelia siphilitica var. siphilitica",
+"common": "great blue lobelia",
+"family": "Campanulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=662"
+},
+{
+"status": "Accepted Name",
+"sci": "Lobelia spicata var. spicata",
+"common": "common spiked lobelia",
+"family": "Campanulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=661"
+},
+{
+"status": "Accepted Name",
+"sci": "Lonicera canadensis",
+"common": "American fly honeysuckle",
+"family": "Caprifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=687"
+},
+{
+"status": "Accepted Name",
+"sci": "Lonicera dioica",
+"common": "smooth-leaved honeysuckle",
+"family": "Caprifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=698"
+},
+{
+"status": "Accepted Name",
+"sci": "Lonicera hirsuta",
+"common": "hairy honeysuckle",
+"family": "Caprifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=717"
+},
+{
+"status": "Accepted Name",
+"sci": "Ludwigia palustris",
+"common": "water purslane",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1965"
+},
+{
+"status": "Accepted Name",
+"sci": "Lupinus perennis ssp. perennis",
+"common": "wild lupine, sundial lupine",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1475"
+},
+{
+"status": "Accepted Name",
+"sci": "Luzula acuminata var. acuminata",
+"common": "hairy wood rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1657"
+},
+{
+"status": "Accepted Name",
+"sci": "Luzula multiflora ssp. multiflora",
+"common": "common wood rush",
+"family": "Juncaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1643"
+},
+{
+"status": "Accepted Name",
+"sci": "Lycopodium clavatum",
+"common": "staghorn clubmoss",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1887"
+},
+{
+"status": "Accepted Name",
+"sci": "Lycopodium lagopus",
+"common": "one-cone clubmoss",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1879"
+},
+{
+"status": "Accepted Name",
+"sci": "Lycopus americanus ssp. americanus",
+"common": "American bugleweed, American water horehound",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1686"
+},
+{
+"status": "Accepted Name",
+"sci": "Lycopus uniflorus",
+"common": "northern bugleweed, northern water horehound",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1735"
+},
+{
+"status": "Accepted Name",
+"sci": "Lycopus virginicus",
+"common": "Virginia bugleweed, Virginia water horehound",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1769"
+},
+{
+"status": "Accepted Name",
+"sci": "Lyonia ligustrina var. ligustrina",
+"common": "maleberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1331"
+},
+{
+"status": "Accepted Name",
+"sci": "Lysimachia borealis",
+"common": "starflower",
+"family": "Primulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2536"
+},
+{
+"status": "Accepted Name",
+"sci": "Lysimachia ciliata",
+"common": "fringed loosestrife",
+"family": "Primulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6483"
+},
+{
+"status": "Accepted Name",
+"sci": "Lysimachia hybrida",
+"common": "lowland loosestrife",
+"family": "Primulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2530"
+},
+{
+"status": "Accepted Name",
+"sci": "Lysimachia quadrifolia",
+"common": "whorled loosestrife",
+"family": "Primulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2532"
+},
+{
+"status": "Accepted Name",
+"sci": "Lysimachia terrestris",
+"common": "swamp candles",
+"family": "Primulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2528"
+},
+{
+"status": "Accepted Name",
+"sci": "Lysimachia thyrsiflora",
+"common": "tufted loosestrife",
+"family": "Primulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2534"
+},
+{
+"status": "Accepted Name",
+"sci": "Lythrum alatum var. alatum",
+"common": "winged loosestrife",
+"family": "Lythraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6577"
+},
+{
+"status": "Accepted Name",
+"sci": "Maianthemum canadense",
+"common": "Canada mayflower",
+"family": "Asparagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1859"
+},
+{
+"status": "Accepted Name",
+"sci": "Maianthemum racemosum",
+"common": "false Solomon\u2019s seal",
+"family": "Asparagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1849"
+},
+{
+"status": "Accepted Name",
+"sci": "Maianthemum stellatum",
+"common": "starry Solomon\u2019s seal",
+"family": "Asparagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1842"
+},
+{
+"status": "Accepted Name",
+"sci": "Maianthemum trifolium",
+"common": "three-leaved Solomon\u2019s seal",
+"family": "Asparagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1853"
+},
+{
+"status": "Accepted Name",
+"sci": "Malaxis unifolia",
+"common": "green adder\u2019s mouth",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1995"
+},
+{
+"status": "Accepted Name",
+"sci": "Malus coronaria",
+"common": "wild crab apple",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2647"
+},
+{
+"status": "Accepted Name",
+"sci": "Matteuccia struthiopteris var. pensylvanica",
+"common": "ostrich fern",
+"family": "Onocleaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1282"
+},
+{
+"status": "Accepted Name",
+"sci": "Medeola virginiana",
+"common": "Indian cucumber root",
+"family": "Liliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1854"
+},
+{
+"status": "Accepted Name",
+"sci": "Melampyrum lineare",
+"common": "cow wheat",
+"family": "Orobanchaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6830"
+},
+{
+"status": "Accepted Name",
+"sci": "Menispermum canadense",
+"common": "moonseed",
+"family": "Menispermaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1912"
+},
+{
+"status": "Accepted Name",
+"sci": "Mentha canadensis",
+"common": "American wild mint",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1761"
+},
+{
+"status": "Accepted Name",
+"sci": "Menyanthes trifoliata",
+"common": "buckbean",
+"family": "Menyanthaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1914"
+},
+{
+"status": "Accepted Name",
+"sci": "Micranthes pensylvanica",
+"common": "swamp saxifrage",
+"family": "Saxifragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2896"
+},
+{
+"status": "Accepted Name",
+"sci": "Micranthes virginiensis",
+"common": "early saxifrage",
+"family": "Saxifragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2902"
+},
+{
+"status": "Accepted Name",
+"sci": "Milium effusum var. cisatlanticum",
+"common": "millet grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2262"
+},
+{
+"status": "Accepted Name",
+"sci": "Mimulus ringens",
+"common": "Allegheny monkey flower",
+"family": "Phrymaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2908"
+},
+{
+"status": "Accepted Name",
+"sci": "Mitchella repens",
+"common": "partridge berry",
+"family": "Rubiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6854"
+},
+{
+"status": "Accepted Name",
+"sci": "Mitella diphylla",
+"common": "two-leaved mitrewort, two-leaved bishop\u2019s cap",
+"family": "Saxifragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6491"
+},
+{
+"status": "Accepted Name",
+"sci": "Mitella nuda",
+"common": "naked mitrewort, naked bishop\u2019s cap",
+"family": "Saxifragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2895"
+},
+{
+"status": "Accepted Name",
+"sci": "Monarda fistulosa var. fistulosa",
+"common": "common wild bergamot",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1758"
+},
+{
+"status": "Accepted Name",
+"sci": "Monarda fistulosa var. mollis",
+"common": "pale wild bergamot",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6920"
+},
+{
+"status": "Accepted Name",
+"sci": "Monarda punctata var. villicaulis",
+"common": "hairy horse mint",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1733"
+},
+{
+"status": "Accepted Name",
+"sci": "Moneses uniflora",
+"common": "one-flowered wintergreen",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1328"
+},
+{
+"status": "Accepted Name",
+"sci": "Monotropa uniflora",
+"common": "Indian pipe",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1327"
+},
+{
+"status": "Accepted Name",
+"sci": "Muhlenbergia frondosa",
+"common": "smooth wire-stemmed muhly",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2384"
+},
+{
+"status": "Accepted Name",
+"sci": "Muhlenbergia glomerata",
+"common": "spike muhly",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2302"
+},
+{
+"status": "Accepted Name",
+"sci": "Muhlenbergia mexicana",
+"common": "hairy wire-stemmed muhly",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2299"
+},
+{
+"status": "Accepted Name",
+"sci": "Muhlenbergia schreberi",
+"common": "nimble Will",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2298"
+},
+{
+"status": "Accepted Name",
+"sci": "Muhlenbergia sobolifera",
+"common": "rock muhly",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2294"
+},
+{
+"status": "Accepted Name",
+"sci": "Muhlenbergia sylvatica",
+"common": "woodland muhly",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2148"
+},
+{
+"status": "Accepted Name",
+"sci": "Muhlenbergia tenuiflora",
+"common": "slender muhly",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2147"
+},
+{
+"status": "Accepted Name",
+"sci": "Myosotis laxa",
+"common": "smaller forget-me-not",
+"family": "Boraginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6905"
+},
+{
+"status": "Accepted Name",
+"sci": "Myosotis verna",
+"common": "spring forget-me-not",
+"family": "Boraginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6906"
+},
+{
+"status": "Accepted Name",
+"sci": "Myrica gale",
+"common": "sweetgale",
+"family": "Myricaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1924"
+},
+{
+"status": "Accepted Name",
+"sci": "Myriophyllum humile",
+"common": "low water milfoil",
+"family": "Haloragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1570"
+},
+{
+"status": "Accepted Name",
+"sci": "Myriophyllum pinnatum",
+"common": "cut-leaved water milfoil",
+"family": "Haloragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1571"
+},
+{
+"status": "Accepted Name",
+"sci": "Myriophyllum verticillatum",
+"common": "whorled water milfoil",
+"family": "Haloragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1573"
+},
+{
+"status": "Accepted Name",
+"sci": "Nabalus albus",
+"common": "white rattlesnake root",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=7021"
+},
+{
+"status": "Accepted Name",
+"sci": "Nabalus altissimus",
+"common": "tall rattlesnake root",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=241"
+},
+{
+"status": "Accepted Name",
+"sci": "Nabalus trifoliolatus",
+"common": "three-leaved rattlesnake root",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=276"
+},
+{
+"status": "Accepted Name",
+"sci": "Najas flexilis",
+"common": "common water nymph, common naiad",
+"family": "Hydrocharitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1927"
+},
+{
+"status": "Accepted Name",
+"sci": "Najas gracillima",
+"common": "slender water nymph, slender naiad",
+"family": "Hydrocharitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1928"
+},
+{
+"status": "Accepted Name",
+"sci": "Najas guadalupensis",
+"common": "Guadalupe water nymph, Guadalupe naiad",
+"family": "Hydrocharitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1930"
+},
+{
+"status": "Accepted Name",
+"sci": "Najas muenscheri",
+"common": "Muenscher\u2019s water nymph, Muenscher\u2019s naiad",
+"family": "Hydrocharitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1931"
+},
+{
+"status": "Accepted Name",
+"sci": "Nuphar advena ssp. advena",
+"common": "intertidal yellow pond lily, intertidal spatter dock",
+"family": "Nymphaeaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1938"
+},
+{
+"status": "Accepted Name",
+"sci": "Nuphar microphylla",
+"common": "small-leaved yellow pond lily, small-leaved spatter dock",
+"family": "Nymphaeaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1940"
+},
+{
+"status": "Accepted Name",
+"sci": "Nuphar microphylla \u00d7 N. variegata = N. \u00d7rubrodisca",
+"common": "red-disked yellow pond lily, red-disked spatter dock",
+"family": "Nymphaeaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1942"
+},
+{
+"status": "Accepted Name",
+"sci": "Nuphar variegata",
+"common": "common yellow pond lily, common spatter dock",
+"family": "Nymphaeaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1939"
+},
+{
+"status": "Accepted Name",
+"sci": "Nymphaea odorata ssp. odorata",
+"common": "fragrant white water lily",
+"family": "Nymphaeaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1937"
+},
+{
+"status": "Accepted Name",
+"sci": "Nyssa sylvatica",
+"common": "blackgum, sourgum",
+"family": "Nyssaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1943"
+},
+{
+"status": "Accepted Name",
+"sci": "Oclemena acuminata",
+"common": "whorled wood aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=462"
+},
+{
+"status": "Accepted Name",
+"sci": "Oenothera biennis",
+"common": "common evening primrose",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6585"
+},
+{
+"status": "Accepted Name",
+"sci": "Oenothera fruticosa ssp. tetragona",
+"common": "northern sundrops",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1969"
+},
+{
+"status": "Accepted Name",
+"sci": "Oenothera oakesiana",
+"common": "Oakes\u2019s evening primrose",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1960"
+},
+{
+"status": "Accepted Name",
+"sci": "Oenothera parviflora",
+"common": "small-flowered evening primrose",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1966"
+},
+{
+"status": "Accepted Name",
+"sci": "Oenothera perennis",
+"common": "small sundrops",
+"family": "Onagraceae",
+"native": "Y",
+"url": "Plant.aspx?id=1972"
+},
+{
+"status": "Accepted Name",
+"sci": "Onoclea sensibilis",
+"common": "sensitive fern",
+"family": "Onocleaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1281"
+},
+{
+"status": "Accepted Name",
+"sci": "Ophioglossum pusillum",
+"common": "northern adder\u2019s tongue",
+"family": "Ophioglossaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1979"
+},
+{
+"status": "Accepted Name",
+"sci": "Orthilia secunda",
+"common": "one-sided wintergreen",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1338"
+},
+{
+"status": "Accepted Name",
+"sci": "Oryzopsis asperifolia",
+"common": "spreading white grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2202"
+},
+{
+"status": "Accepted Name",
+"sci": "Osmorhiza claytonii",
+"common": "bland sweet cicely",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6637"
+},
+{
+"status": "Accepted Name",
+"sci": "Osmorhiza longistylis",
+"common": "aniseroot, long-styled sweet cicely",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6636"
+},
+{
+"status": "Accepted Name",
+"sci": "Osmunda claytoniana",
+"common": "interrupted fern",
+"family": "Osmundaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2052"
+},
+{
+"status": "Accepted Name",
+"sci": "Osmunda regalis var. spectabilis",
+"common": "royal fern",
+"family": "Osmundaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2053"
+},
+{
+"status": "Accepted Name",
+"sci": "Osmundastrum cinnamomeum var. cinnamomeum",
+"common": "cinnamon fern",
+"family": "Osmundaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2051"
+},
+{
+"status": "Accepted Name",
+"sci": "Ostrya virginiana",
+"common": "hop hornbeam, ironwood",
+"family": "Betulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6305"
+},
+{
+"status": "Accepted Name",
+"sci": "Oxalis florida",
+"common": "flowering yellow wood sorrel",
+"family": "Oxalidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7206"
+},
+{
+"status": "Accepted Name",
+"sci": "Oxalis stricta",
+"common": "common yellow wood sorrel",
+"family": "Oxalidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2056"
+},
+{
+"status": "Accepted Name",
+"sci": "Packera aurea",
+"common": "golden ragwort",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=435"
+},
+{
+"status": "Accepted Name",
+"sci": "Packera obovata",
+"common": "round-leaved ragwort",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=7034"
+},
+{
+"status": "Accepted Name",
+"sci": "Packera paupercula var. paupercula",
+"common": "balsam groundsel",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=281"
+},
+{
+"status": "Accepted Name",
+"sci": "Packera schweinitziana",
+"common": "Schweinitz\u2019s ragwort",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=7032"
+},
+{
+"status": "Accepted Name",
+"sci": "Palustricodon aparinoides",
+"common": "marsh bellflower",
+"family": "Campanulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=671"
+},
+{
+"status": "Accepted Name",
+"sci": "Panax quinquefolius",
+"common": "American ginseng",
+"family": "Araliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=143"
+},
+{
+"status": "Accepted Name",
+"sci": "Panax trifolius",
+"common": "dwarf ginseng",
+"family": "Araliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=144"
+},
+{
+"status": "Accepted Name",
+"sci": "Panicum capillare ssp. capillare",
+"common": "common witch grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2398"
+},
+{
+"status": "Accepted Name",
+"sci": "Panicum dichotomiflorum ssp. dichotomiflorum",
+"common": "smooth panic grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2208"
+},
+{
+"status": "Accepted Name",
+"sci": "Panicum flexile",
+"common": "wiry witch grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6710"
+},
+{
+"status": "Accepted Name",
+"sci": "Panicum philadelphicum ssp. gattingeri",
+"common": "Gattinger\u2019s witch grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2358"
+},
+{
+"status": "Accepted Name",
+"sci": "Panicum philadelphicum ssp. philadelphicum",
+"common": "Philadelphia witch grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2357"
+},
+{
+"status": "Accepted Name",
+"sci": "Panicum tuckermanii",
+"common": "Tuckerman\u2019s witch grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7228"
+},
+{
+"status": "Accepted Name",
+"sci": "Parietaria pensylvanica",
+"common": "Pennsylvania pellitory",
+"family": "Urticaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6300"
+},
+{
+"status": "Accepted Name",
+"sci": "Parnassia glauca",
+"common": "common grass-of-Parnassus",
+"family": "Celastraceae",
+"native": "Y",
+"url": "Plant.aspx?id=2894"
+},
+{
+"status": "Accepted Name",
+"sci": "Parogonum ciliinode",
+"common": "fringed bindweed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2440"
+},
+{
+"status": "Accepted Name",
+"sci": "Paronychia canadensis",
+"common": "smooth forked chickweed",
+"family": "Caryophyllaceae",
+"native": "Y",
+"url": "Plant.aspx?id=784"
+},
+{
+"status": "Accepted Name",
+"sci": "Parthenocissus inserta",
+"common": "thicket creeper",
+"family": "Vitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7093"
+},
+{
+"status": "Accepted Name",
+"sci": "Parthenocissus quinquefolia",
+"common": "Virginia creeper",
+"family": "Vitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3120"
+},
+{
+"status": "Accepted Name",
+"sci": "Paspalum setaceum var. muhlenbergii",
+"common": "hurrah bead grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2177"
+},
+{
+"status": "Accepted Name",
+"sci": "Patis racemosa",
+"common": "black-fruited rice grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2363"
+},
+{
+"status": "Accepted Name",
+"sci": "Pedicularis canadensis",
+"common": "wood betony, eastern lousewort",
+"family": "Orobanchaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6833"
+},
+{
+"status": "Accepted Name",
+"sci": "Pedicularis lanceolata",
+"common": "marsh lousewort",
+"family": "Orobanchaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2945"
+},
+{
+"status": "Accepted Name",
+"sci": "Pellaea atropurpurea",
+"common": "purple cliffbrake",
+"family": "Pteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2548"
+},
+{
+"status": "Accepted Name",
+"sci": "Pellaea glabella ssp. glabella",
+"common": "smooth cliffbrake",
+"family": "Pteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2545"
+},
+{
+"status": "Accepted Name",
+"sci": "Peltandra virginica",
+"common": "green arrow arum, tuckahoe",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=132"
+},
+{
+"status": "Accepted Name",
+"sci": "Penstemon hirsutus",
+"common": "hairy beardtongue",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2944"
+},
+{
+"status": "Accepted Name",
+"sci": "Penstemon pallidus",
+"common": "pale beardtongue",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2943"
+},
+{
+"status": "Accepted Name",
+"sci": "Penthorum sedoides",
+"common": "ditch stonecrop",
+"family": "Penthoraceae",
+"native": "Y",
+"url": "Plant.aspx?id=907"
+},
+{
+"status": "Accepted Name",
+"sci": "Persicaria amphibia ssp. laevimarginata",
+"common": "American water smartweed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2466"
+},
+{
+"status": "Accepted Name",
+"sci": "Persicaria arifolia",
+"common": "halberd-leaved tearthumb",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6352"
+},
+{
+"status": "Accepted Name",
+"sci": "Persicaria coccinea",
+"common": "scarlet smartweed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7458"
+},
+{
+"status": "Accepted Name",
+"sci": "Persicaria hydropiperoides",
+"common": "mild water pepper",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2471"
+},
+{
+"status": "Accepted Name",
+"sci": "Persicaria lapathifolia",
+"common": "dock-leaved smartweed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2467"
+},
+{
+"status": "Accepted Name",
+"sci": "Persicaria pensylvanica",
+"common": "Pennsylvania smartweed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2438"
+},
+{
+"status": "Accepted Name",
+"sci": "Persicaria punctata",
+"common": "dotted smartweed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6360"
+},
+{
+"status": "Accepted Name",
+"sci": "Persicaria sagittata",
+"common": "arrow-leaved tearthumb",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6353"
+},
+{
+"status": "Accepted Name",
+"sci": "Persicaria virginiana",
+"common": "jumpseed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6361"
+},
+{
+"status": "Accepted Name",
+"sci": "Petasites frigidus var. palmatus",
+"common": "sweet coltsfoot",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=243"
+},
+{
+"status": "Accepted Name",
+"sci": "Phalaris arundinacea",
+"common": "reed canary grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2411"
+},
+{
+"status": "Accepted Name",
+"sci": "Phegopteris connectilis",
+"common": "long beech fern",
+"family": "Thelypteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3033"
+},
+{
+"status": "Accepted Name",
+"sci": "Phegopteris hexagonoptera",
+"common": "broad beech fern",
+"family": "Thelypteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3030"
+},
+{
+"status": "Accepted Name",
+"sci": "Phryma leptostachya",
+"common": "lopseed",
+"family": "Phrymaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3069"
+},
+{
+"status": "Accepted Name",
+"sci": "Physalis heterophylla",
+"common": "clammy ground cherry",
+"family": "Solanaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2998"
+},
+{
+"status": "Accepted Name",
+"sci": "Physalis longifolia var. subglabrata",
+"common": "long-leaved ground cherry",
+"family": "Solanaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2999"
+},
+{
+"status": "Accepted Name",
+"sci": "Physalis virginiana var. virginiana",
+"common": "Virginia ground cherry",
+"family": "Solanaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3005"
+},
+{
+"status": "Accepted Name",
+"sci": "Physostegia virginiana ssp. virginiana",
+"common": "northern obedient plant",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1750"
+},
+{
+"status": "Accepted Name",
+"sci": "Phytolacca americana var. americana",
+"common": "pokeweed",
+"family": "Phytolaccaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2072"
+},
+{
+"status": "Accepted Name",
+"sci": "Picea glauca",
+"common": "white spruce",
+"family": "Pinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2082"
+},
+{
+"status": "Accepted Name",
+"sci": "Picea mariana",
+"common": "black spruce",
+"family": "Pinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6272"
+},
+{
+"status": "Accepted Name",
+"sci": "Picea rubens",
+"common": "red spruce",
+"family": "Pinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2091"
+},
+{
+"status": "Accepted Name",
+"sci": "Pilea pumila var. pumila",
+"common": "green-fruited clearweed",
+"family": "Urticaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3052"
+},
+{
+"status": "Accepted Name",
+"sci": "Pinus resinosa",
+"common": "red pine",
+"family": "Pinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2086"
+},
+{
+"status": "Accepted Name",
+"sci": "Pinus rigida",
+"common": "pitch pine",
+"family": "Pinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6273"
+},
+{
+"status": "Accepted Name",
+"sci": "Pinus strobus",
+"common": "white pine",
+"family": "Pinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2087"
+},
+{
+"status": "Accepted Name",
+"sci": "Piptatheropsis pungens",
+"common": "short-awned rice grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2362"
+},
+{
+"status": "Accepted Name",
+"sci": "Plantago rugelii",
+"common": "Rugel\u2019s plantain",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2095"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanthera aquilonis",
+"common": "northern green bog orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2044"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanthera ciliaris",
+"common": "orange fringed orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2008"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanthera clavellata",
+"common": "little club spur orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2013"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanthera dilatata var. dilatata",
+"common": "white bog orchid, bog candle",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6661"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanthera flava var. herbiola",
+"common": "northern tubercled orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2018"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanthera hookeri",
+"common": "Hooker\u2019s orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2020"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanthera lacera",
+"common": "ragged fringed orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2010"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanthera orbiculata",
+"common": "small-spurred round-leaved orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1993"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanthera psycodes",
+"common": "lesser purple fringed orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6659"
+},
+{
+"status": "Accepted Name",
+"sci": "Platanus occidentalis",
+"common": "eastern sycamore",
+"family": "Platanaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2102"
+},
+{
+"status": "Accepted Name",
+"sci": "Poa alsodes",
+"common": "grove blue grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2106"
+},
+{
+"status": "Accepted Name",
+"sci": "Poa palustris",
+"common": "fowl blue grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6704"
+},
+{
+"status": "Accepted Name",
+"sci": "Poa saltuensis ssp. saltuensis",
+"common": "common weak blue grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2145"
+},
+{
+"status": "Accepted Name",
+"sci": "Podophyllum peltatum",
+"common": "may apple",
+"family": "Berberidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6286"
+},
+{
+"status": "Accepted Name",
+"sci": "Pogonia ophioglossoides",
+"common": "rose pogonia",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1996"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygala polygama",
+"common": "bitter milkwort",
+"family": "Polygalaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2422"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygala sanguinea",
+"common": "blood milkwort",
+"family": "Polygalaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2421"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygala senega",
+"common": "Seneca snakeroot",
+"family": "Polygalaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2420"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygala verticillata",
+"common": "whorled milkwort",
+"family": "Polygalaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2428"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygaloides paucifolia",
+"common": "gaywings, fringed milkwort",
+"family": "Polygalaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2423"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygonatum biflorum var. biflorum",
+"common": "small Solomon\u2019s seal",
+"family": "Asparagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1816"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygonatum biflorum var. commutatum",
+"common": "large Solomon\u2019s seal",
+"family": "Asparagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7468"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygonatum pubescens",
+"common": "hairy Solomon\u2019s seal",
+"family": "Asparagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1818"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygonum buxiforme",
+"common": "American knotweed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2450"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygonum douglasii",
+"common": "Douglas\u2019s knotweed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2455"
+},
+{
+"status": "Accepted Name",
+"sci": "Polygonum erectum",
+"common": "erect knotweed",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2453"
+},
+{
+"status": "Accepted Name",
+"sci": "Polypodium appalachianum",
+"common": "Appalachian rock polypody, Appalachian polypody",
+"family": "Polypodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2481"
+},
+{
+"status": "Accepted Name",
+"sci": "Polypodium virginianum",
+"common": "Virginian rock polypody, Virginian polypody",
+"family": "Polypodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2480"
+},
+{
+"status": "Accepted Name",
+"sci": "Polystichum acrostichoides",
+"common": "Christmas fern",
+"family": "Dryopteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1280"
+},
+{
+"status": "Accepted Name",
+"sci": "Pontederia cordata",
+"common": "pickerel weed",
+"family": "Pontederiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2482"
+},
+{
+"status": "Accepted Name",
+"sci": "Populus balsamifera",
+"common": "balsam poplar",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2867"
+},
+{
+"status": "Accepted Name",
+"sci": "Populus deltoides ssp. deltoides",
+"common": "eastern cottonwood",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2855"
+},
+{
+"status": "Accepted Name",
+"sci": "Populus grandidentata",
+"common": "big-toothed aspen",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6408"
+},
+{
+"status": "Accepted Name",
+"sci": "Populus tremuloides",
+"common": "trembling aspen, quaking aspen",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2851"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton alpinus",
+"common": "red pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2510"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton amplifolius",
+"common": "big-leaved pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2512"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton berchtoldii",
+"common": "Berchtold\u2019s pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2497"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton bicupulatus",
+"common": "New England snailseed pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2493"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton epihydrus",
+"common": "ribbon-leaved pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2507"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton foliosus ssp. foliosus",
+"common": "leafy pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2506"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton friesii",
+"common": "Fries\u2019s pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2505"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton gramineus",
+"common": "grass-leaved pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2503"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton gramineus \u00d7 P. perfoliatus = P. \u00d7nitens",
+"common": "shining pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2492"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton hillii",
+"common": "Hill\u2019s pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2499"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton hillii \u00d7 P. zosteriformis = P. \u00d7ogdenii",
+"common": "Ogden\u2019s pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2514"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton illinoensis",
+"common": "Illinois pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2496"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton natans",
+"common": "floating-leaved pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2495"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton nodosus",
+"common": "long-leaved pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2494"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton oakesianus",
+"common": "Oakes\u2019s pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2521"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton obtusifolius",
+"common": "blunt-leaved pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2517"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton perfoliatus",
+"common": "clasping-leaved pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2513"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton praelongus",
+"common": "white-stemmed pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2520"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton pusillus",
+"common": "common narrow-leaved pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2502"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton richardsonii",
+"common": "Richard\u2019s pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2515"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton robbinsii",
+"common": "Robbins\u2019s pondweed, fern pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2508"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton spirillus",
+"common": "northern snailseed pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2524"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton strictifolius",
+"common": "straight-leaved pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2516"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton vaseyi",
+"common": "Vasey\u2019s pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2509"
+},
+{
+"status": "Accepted Name",
+"sci": "Potamogeton zosteriformis",
+"common": "flat-stemmed pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2518"
+},
+{
+"status": "Accepted Name",
+"sci": "Potentilla anserina ssp. anserina",
+"common": "common silverweed",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7104"
+},
+{
+"status": "Accepted Name",
+"sci": "Potentilla canadensis",
+"common": "dwarf cinquefoil",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2640"
+},
+{
+"status": "Accepted Name",
+"sci": "Potentilla norvegica",
+"common": "ternate-leaved cinquefoil",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2719"
+},
+{
+"status": "Accepted Name",
+"sci": "Potentilla simplex",
+"common": "oldfield cinquefoil",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2643"
+},
+{
+"status": "Accepted Name",
+"sci": "Prunus nigra",
+"common": "Canada plum",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2657"
+},
+{
+"status": "Accepted Name",
+"sci": "Prunus pensylvanica",
+"common": "pin cherry, fire cherry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6519"
+},
+{
+"status": "Accepted Name",
+"sci": "Prunus serotina var. serotina",
+"common": "wild black cherry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2652"
+},
+{
+"status": "Accepted Name",
+"sci": "Prunus susquehanae",
+"common": "Appalachian cherry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2653"
+},
+{
+"status": "Accepted Name",
+"sci": "Prunus virginiana var. virginiana",
+"common": "choke cherry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2704"
+},
+{
+"status": "Accepted Name",
+"sci": "Pseudognaphalium macounii",
+"common": "clammy rabbit tobacco",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=512"
+},
+{
+"status": "Accepted Name",
+"sci": "Pseudognaphalium obtusifolium",
+"common": "fragrant rabbit tobacco",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=310"
+},
+{
+"status": "Accepted Name",
+"sci": "Pteridium aquilinum ssp. latiusculum",
+"common": "eastern bracken fern",
+"family": "Dennstaedtiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1231"
+},
+{
+"status": "Accepted Name",
+"sci": "Pterospora andromedea",
+"common": "pinedrops",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1322"
+},
+{
+"status": "Accepted Name",
+"sci": "Pycnanthemum muticum",
+"common": "short-toothed mountain mint",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1775"
+},
+{
+"status": "Accepted Name",
+"sci": "Pycnanthemum tenuifolium",
+"common": "narrow-leaved mountain mint",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1774"
+},
+{
+"status": "Accepted Name",
+"sci": "Pycnanthemum virginianum",
+"common": "Virginia mountain mint",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1771"
+},
+{
+"status": "Accepted Name",
+"sci": "Pyrola americana",
+"common": "round-leaved shinleaf",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1323"
+},
+{
+"status": "Accepted Name",
+"sci": "Pyrola chlorantha",
+"common": "green-flowered shinleaf",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1325"
+},
+{
+"status": "Accepted Name",
+"sci": "Pyrola elliptica",
+"common": "common shinleaf",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1334"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus alba",
+"common": "white oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6301"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus alba \u00d7 Q. montana = Q. \u00d7saulii",
+"common": "Saul\u2019s oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1521"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus bicolor",
+"common": "swamp white oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1501"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus coccinea",
+"common": "scarlet oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1506"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus ilicifolia",
+"common": "scrub oak, bear oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1500"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus macrocarpa",
+"common": "bur oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1498"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus montana",
+"common": "chestnut oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1505"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus muehlenbergii",
+"common": "yellow oak, chinquapin oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1514"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus rubra",
+"common": "northern red oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6303"
+},
+{
+"status": "Accepted Name",
+"sci": "Quercus velutina",
+"common": "black oak",
+"family": "Fagaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1512"
+},
+{
+"status": "Accepted Name",
+"sci": "Ranunculus abortivus",
+"common": "kidney-leaved buttercup, kidney-leaved crowfoot",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2554"
+},
+{
+"status": "Accepted Name",
+"sci": "Ranunculus allegheniensis",
+"common": "Allegheny buttercup, Allegheny crowfoot",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2611"
+},
+{
+"status": "Accepted Name",
+"sci": "Ranunculus caricetorum",
+"common": "northern swamp buttercup, northern swamp crowfoot",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2609"
+},
+{
+"status": "Accepted Name",
+"sci": "Ranunculus flabellaris",
+"common": "yellow water buttercup, yellow water crowfoot",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2606"
+},
+{
+"status": "Accepted Name",
+"sci": "Ranunculus hispidus",
+"common": "woodland buttercup, woodland crowfoot",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2602"
+},
+{
+"status": "Accepted Name",
+"sci": "Ranunculus longirostris",
+"common": "long-beaked white water buttercup",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7647"
+},
+{
+"status": "Accepted Name",
+"sci": "Ranunculus pensylvanicus",
+"common": "bristly buttercup, bristly crowfoot",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6283"
+},
+{
+"status": "Accepted Name",
+"sci": "Ranunculus recurvatus var. recurvatus",
+"common": "hooked buttercup, hooked crowfoot",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2566"
+},
+{
+"status": "Accepted Name",
+"sci": "Ranunculus trichophyllus",
+"common": "white water buttercup, white water crowfoot",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7648"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhamnus alnifolia",
+"common": "alder-leaved buckthorn",
+"family": "Rhamnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2620"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhexia virginica",
+"common": "Virginia meadow beauty",
+"family": "Melastomataceae",
+"native": "Y",
+"url": "Plant.aspx?id=1909"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhododendron groenlandicum",
+"common": "Labrador tea",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1351"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhododendron maximum",
+"common": "great rosebay, great laurel",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1341"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhododendron prinophyllum",
+"common": "early azalea",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1339"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhus aromatica var. aromatica",
+"common": "fragrant sumac",
+"family": "Anacardiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=63"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhus copallinum var. copallinum",
+"common": "common winged sumac",
+"family": "Anacardiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=68"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhus glabra",
+"common": "smooth sumac",
+"family": "Anacardiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=70"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhus glabra \u00d7 R. typhina = R. \u00d7borealis",
+"common": "northern sumac",
+"family": "Anacardiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=69"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhus typhina",
+"common": "staghorn sumac",
+"family": "Anacardiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=67"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhynchospora capitellata",
+"common": "brownish beak sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1105"
+},
+{
+"status": "Accepted Name",
+"sci": "Rhynchospora fusca",
+"common": "sooty beak sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1108"
+},
+{
+"status": "Accepted Name",
+"sci": "Ribes americanum",
+"common": "wild black currant",
+"family": "Grossulariaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1561"
+},
+{
+"status": "Accepted Name",
+"sci": "Ribes cynosbati",
+"common": "prickly gooseberry, dogberry",
+"family": "Grossulariaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1564"
+},
+{
+"status": "Accepted Name",
+"sci": "Ribes hirtellum",
+"common": "northern gooseberry",
+"family": "Grossulariaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1565"
+},
+{
+"status": "Accepted Name",
+"sci": "Ribes rotundifolium",
+"common": "round-leaved gooseberry",
+"family": "Grossulariaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1558"
+},
+{
+"status": "Accepted Name",
+"sci": "Rorippa aquatica",
+"common": "lake water cress",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=645"
+},
+{
+"status": "Accepted Name",
+"sci": "Rorippa palustris ssp. hispida",
+"common": "hairy yellow cress",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6463"
+},
+{
+"status": "Accepted Name",
+"sci": "Rorippa palustris ssp. palustris",
+"common": "marsh yellow cress",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6464"
+},
+{
+"status": "Accepted Name",
+"sci": "Rosa acicularis ssp. sayi",
+"common": "bristly rose",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2641"
+},
+{
+"status": "Accepted Name",
+"sci": "Rosa blanda",
+"common": "smooth rose",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6522"
+},
+{
+"status": "Accepted Name",
+"sci": "Rosa carolina ssp. carolina",
+"common": "eastern pasture rose",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2744"
+},
+{
+"status": "Accepted Name",
+"sci": "Rosa palustris",
+"common": "swamp rose",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2737"
+},
+{
+"status": "Accepted Name",
+"sci": "Rosa setigera",
+"common": "Ozark rose, climbing rose",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2736"
+},
+{
+"status": "Accepted Name",
+"sci": "Rosa virginiana",
+"common": "Virginia rose",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2750"
+},
+{
+"status": "Accepted Name",
+"sci": "Rubus allegheniensis",
+"common": "common blackberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2747"
+},
+{
+"status": "Accepted Name",
+"sci": "Rubus flagellaris",
+"common": "northern dewberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2757"
+},
+{
+"status": "Accepted Name",
+"sci": "Rubus hispidus",
+"common": "swamp dewberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2756"
+},
+{
+"status": "Accepted Name",
+"sci": "Rubus idaeus ssp. strigosus \u00d7 R. occidentalis = R. \u00d7neglectus",
+"common": "purple raspberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2702"
+},
+{
+"status": "Accepted Name",
+"sci": "Rubus occidentalis",
+"common": "black raspberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2751"
+},
+{
+"status": "Accepted Name",
+"sci": "Rubus odoratus",
+"common": "purple-flowering raspberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2759"
+},
+{
+"status": "Accepted Name",
+"sci": "Rubus pensilvanicus",
+"common": "Pennsylvania blackberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2749"
+},
+{
+"status": "Accepted Name",
+"sci": "Rubus pubescens",
+"common": "dwarf raspberry",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6534"
+},
+{
+"status": "Accepted Name",
+"sci": "Rubus repens",
+"common": "dewdrop",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6508"
+},
+{
+"status": "Accepted Name",
+"sci": "Rudbeckia laciniata var. laciniata",
+"common": "green-headed coneflower",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=7026"
+},
+{
+"status": "Accepted Name",
+"sci": "Rumex altissimus",
+"common": "pale dock",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2445"
+},
+{
+"status": "Accepted Name",
+"sci": "Rumex britannica",
+"common": "great water dock",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2470"
+},
+{
+"status": "Accepted Name",
+"sci": "Rumex triangulivalvis",
+"common": "white dock",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2476"
+},
+{
+"status": "Accepted Name",
+"sci": "Rumex verticillatus",
+"common": "swamp dock",
+"family": "Polygonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2475"
+},
+{
+"status": "Accepted Name",
+"sci": "Sagittaria cuneata",
+"common": "northern arrowhead",
+"family": "Alismataceae",
+"native": "Y",
+"url": "Plant.aspx?id=47"
+},
+{
+"status": "Accepted Name",
+"sci": "Sagittaria graminea ssp. graminea",
+"common": "grass-leaved arrowhead",
+"family": "Alismataceae",
+"native": "Y",
+"url": "Plant.aspx?id=45"
+},
+{
+"status": "Accepted Name",
+"sci": "Sagittaria latifolia",
+"common": "common arrowhead",
+"family": "Alismataceae",
+"native": "Y",
+"url": "Plant.aspx?id=44"
+},
+{
+"status": "Accepted Name",
+"sci": "Sagittaria rigida",
+"common": "sessile-fruited arrowhead",
+"family": "Alismataceae",
+"native": "Y",
+"url": "Plant.aspx?id=43"
+},
+{
+"status": "Accepted Name",
+"sci": "Salix bebbiana",
+"common": "Bebb\u2019s willow",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2887"
+},
+{
+"status": "Accepted Name",
+"sci": "Salix candida",
+"common": "sage-leaved willow",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2880"
+},
+{
+"status": "Accepted Name",
+"sci": "Salix eriocephala",
+"common": "heart-leaved willow, Missouri willow",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2862"
+},
+{
+"status": "Accepted Name",
+"sci": "Salix humilis var. humilis",
+"common": "prairie willow, upland willow",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2885"
+},
+{
+"status": "Accepted Name",
+"sci": "Salix lucida",
+"common": "shining willow",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6415"
+},
+{
+"status": "Accepted Name",
+"sci": "Salix nigra",
+"common": "black willow",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2886"
+},
+{
+"status": "Accepted Name",
+"sci": "Salix serissima",
+"common": "autumn willow",
+"family": "Salicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2872"
+},
+{
+"status": "Accepted Name",
+"sci": "Sambucus nigra ssp. canadensis",
+"common": "common elderberry",
+"family": "Viburnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=730"
+},
+{
+"status": "Accepted Name",
+"sci": "Sambucus racemosa",
+"common": "red elderberry",
+"family": "Viburnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=703"
+},
+{
+"status": "Accepted Name",
+"sci": "Samolus valerandi",
+"common": "water pimpernel, brookweed",
+"family": "Primulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2539"
+},
+{
+"status": "Accepted Name",
+"sci": "Sanguinaria canadensis",
+"common": "bloodroot",
+"family": "Papaveraceae",
+"native": "Y",
+"url": "Plant.aspx?id=2063"
+},
+{
+"status": "Accepted Name",
+"sci": "Sanguisorba canadensis",
+"common": "Canadian burnet",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6537"
+},
+{
+"status": "Accepted Name",
+"sci": "Sanicula canadensis var. canadensis",
+"common": "common Canada sanicle, common Canada snakeroot",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=94"
+},
+{
+"status": "Accepted Name",
+"sci": "Sanicula marilandica",
+"common": "Maryland sanicle, Maryland snakeroot",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=95"
+},
+{
+"status": "Accepted Name",
+"sci": "Sanicula odorata",
+"common": "clustered sanicle, clustered snakeroot",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=90"
+},
+{
+"status": "Accepted Name",
+"sci": "Sanicula trifoliata",
+"common": "large-fruited sanicle, large-fruited snakeroot",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=79"
+},
+{
+"status": "Accepted Name",
+"sci": "Sarracenia purpurea",
+"common": "purple pitcherplant",
+"family": "Sarraceniaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6370"
+},
+{
+"status": "Accepted Name",
+"sci": "Sassafras albidum",
+"common": "sassafras",
+"family": "Lauraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6276"
+},
+{
+"status": "Accepted Name",
+"sci": "Schizachne purpurascens",
+"common": "false melic grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2349"
+},
+{
+"status": "Accepted Name",
+"sci": "Schizachyrium scoparium var. scoparium",
+"common": "little bluestem",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2187"
+},
+{
+"status": "Accepted Name",
+"sci": "Schoenoplectiella purshiana var. purshiana",
+"common": "weak-stalked bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1116"
+},
+{
+"status": "Accepted Name",
+"sci": "Schoenoplectiella smithii var. setosa",
+"common": "Smith\u2019s bristly bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=7115"
+},
+{
+"status": "Accepted Name",
+"sci": "Schoenoplectus acutus var. acutus",
+"common": "hard-stemmed bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1128"
+},
+{
+"status": "Accepted Name",
+"sci": "Schoenoplectus heterochaetus",
+"common": "slender bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=981"
+},
+{
+"status": "Accepted Name",
+"sci": "Schoenoplectus subterminalis",
+"common": "water bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1118"
+},
+{
+"status": "Accepted Name",
+"sci": "Schoenoplectus tabernaemontani",
+"common": "soft-stemmed bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1119"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus ancistrochaetus",
+"common": "northeastern bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1121"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus atrocinctus",
+"common": "black-girdled wool grass",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1122"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus atrovirens",
+"common": "dark-green bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1123"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus cyperinus",
+"common": "common wool grass",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1124"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus expansus",
+"common": "wood bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1125"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus georgianus",
+"common": "Georgia bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1126"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus hattorianus",
+"common": "mosquito bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1127"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus microcarpus",
+"common": "barber-pole bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1086"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus pedicellatus",
+"common": "stalked wool grass",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1114"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus pendulus",
+"common": "pendulous bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1077"
+},
+{
+"status": "Accepted Name",
+"sci": "Scirpus polyphyllus",
+"common": "leafy bulrush",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1078"
+},
+{
+"status": "Accepted Name",
+"sci": "Scrophularia marilandica",
+"common": "carpenter\u2019s square",
+"family": "Scrophulariaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6835"
+},
+{
+"status": "Accepted Name",
+"sci": "Scutellaria galericulata",
+"common": "marsh skullcap",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1764"
+},
+{
+"status": "Accepted Name",
+"sci": "Scutellaria lateriflora",
+"common": "mad dog skullcap",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1718"
+},
+{
+"status": "Accepted Name",
+"sci": "Scutellaria parvula var. missouriensis",
+"common": "Leonard\u2019s skullcap",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6929"
+},
+{
+"status": "Accepted Name",
+"sci": "Selaginella apoda",
+"common": "meadow spikemoss",
+"family": "Selaginellaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6257"
+},
+{
+"status": "Accepted Name",
+"sci": "Selaginella rupestris",
+"common": "rock spikemoss",
+"family": "Selaginellaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6258"
+},
+{
+"status": "Accepted Name",
+"sci": "Senna hebecarpa",
+"common": "northern wild senna",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1464"
+},
+{
+"status": "Accepted Name",
+"sci": "Sibbaldia tridentata",
+"common": "three-toothed cinquefoil",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2707"
+},
+{
+"status": "Accepted Name",
+"sci": "Sicyos angulatus",
+"common": "bur cucumber",
+"family": "Cucurbitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6407"
+},
+{
+"status": "Accepted Name",
+"sci": "Silene antirrhina",
+"common": "sleepy catchfly",
+"family": "Caryophyllaceae",
+"native": "Y",
+"url": "Plant.aspx?id=774"
+},
+{
+"status": "Accepted Name",
+"sci": "Sisyrinchium angustifolium",
+"common": "narrow-leaved blue-eyed grass",
+"family": "Iridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6672"
+},
+{
+"status": "Accepted Name",
+"sci": "Sisyrinchium montanum",
+"common": "mountain blue-eyed grass",
+"family": "Iridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1620"
+},
+{
+"status": "Accepted Name",
+"sci": "Sium suave",
+"common": "hemlock water parsnip",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=72"
+},
+{
+"status": "Accepted Name",
+"sci": "Smilax herbacea",
+"common": "common carrion flower",
+"family": "Smilacaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2987"
+},
+{
+"status": "Accepted Name",
+"sci": "Solanum carolinense var. carolinense",
+"common": "horse nettle",
+"family": "Solanaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6879"
+},
+{
+"status": "Accepted Name",
+"sci": "Solanum emulans",
+"common": "eastern black nightshade",
+"family": "Solanaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3008"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago altissima ssp. altissima",
+"common": "tall goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=408"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago arguta",
+"common": "cut-leaved goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=282"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago bicolor",
+"common": "silver rod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=283"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago caesia var. caesia",
+"common": "blue-stemmed goldenrod, wreath goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=284"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago canadensis var. canadensis",
+"common": "Canada goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=285"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago flexicaulis",
+"common": "zigzag goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=278"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago gigantea",
+"common": "swamp goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=261"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago hispida",
+"common": "hairy goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=262"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago juncea",
+"common": "early goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=266"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago nemoralis ssp. nemoralis",
+"common": "gray goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=229"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago patula",
+"common": "rough-leaved goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=271"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago ptarmicoides",
+"common": "upland white flat-topped goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=272"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago puberula",
+"common": "downy goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=7040"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago racemosa",
+"common": "riverbank goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=404"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago randii",
+"common": "Rand\u2019s goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=405"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago rugosa var. rugosa",
+"common": "common wrinkle-leaved goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=406"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago squarrosa",
+"common": "stout goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=194"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago uliginosa var. uliginosa",
+"common": "bog goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=7820"
+},
+{
+"status": "Accepted Name",
+"sci": "Solidago ulmifolia var. ulmifolia",
+"common": "elm-leaved goldenrod",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=197"
+},
+{
+"status": "Accepted Name",
+"sci": "Sorghastrum nutans",
+"common": "Indian grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2225"
+},
+{
+"status": "Accepted Name",
+"sci": "Sparganium americanum",
+"common": "American bur-reed",
+"family": "Typhaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3013"
+},
+{
+"status": "Accepted Name",
+"sci": "Sparganium angustifolium",
+"common": "narrow-leaved bur-reed",
+"family": "Typhaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3016"
+},
+{
+"status": "Accepted Name",
+"sci": "Sparganium chlorocarpum",
+"common": "green-fruited bur-reed",
+"family": "Typhaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6689"
+},
+{
+"status": "Accepted Name",
+"sci": "Sparganium eurycarpum",
+"common": "giant bur-reed",
+"family": "Typhaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3015"
+},
+{
+"status": "Accepted Name",
+"sci": "Sparganium natans",
+"common": "small bur-reed",
+"family": "Typhaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3014"
+},
+{
+"status": "Accepted Name",
+"sci": "Sphenopholis intermedia",
+"common": "slender wedge grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2331"
+},
+{
+"status": "Accepted Name",
+"sci": "Sphenopholis nitida",
+"common": "shiny wedge grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2213"
+},
+{
+"status": "Accepted Name",
+"sci": "Sphenopholis obtusata",
+"common": "prairie wedge grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2192"
+},
+{
+"status": "Accepted Name",
+"sci": "Spinulum annotinum",
+"common": "common bristly clubmoss",
+"family": "Lycopodiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1876"
+},
+{
+"status": "Accepted Name",
+"sci": "Spiraea alba var. latifolia",
+"common": "broad-leaved meadowsweet",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2732"
+},
+{
+"status": "Accepted Name",
+"sci": "Spiraea tomentosa",
+"common": "steeplebush",
+"family": "Rosaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2688"
+},
+{
+"status": "Accepted Name",
+"sci": "Spiranthes cernua",
+"common": "nodding ladies\u2019 tresses",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6658"
+},
+{
+"status": "Accepted Name",
+"sci": "Spiranthes lacera var. lacera",
+"common": "northern slender ladies\u2019 tresses",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1992"
+},
+{
+"status": "Accepted Name",
+"sci": "Spiranthes lucida",
+"common": "shining ladies\u2019 tresses",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6657"
+},
+{
+"status": "Accepted Name",
+"sci": "Spiranthes ochroleuca",
+"common": "yellow ladies\u2019 tresses",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2017"
+},
+{
+"status": "Accepted Name",
+"sci": "Spirodela polyrhiza",
+"common": "common duckmeal",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=1778"
+},
+{
+"status": "Accepted Name",
+"sci": "Sporobolus compositus var. compositus",
+"common": "rough dropseed",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6695"
+},
+{
+"status": "Accepted Name",
+"sci": "Sporobolus michauxianus",
+"common": "prairie cord grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2216"
+},
+{
+"status": "Accepted Name",
+"sci": "Sporobolus neglectus",
+"common": "small dropseed",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2204"
+},
+{
+"status": "Accepted Name",
+"sci": "Sporobolus vaginiflorus var. vaginiflorus",
+"common": "poverty dropseed",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2271"
+},
+{
+"status": "Accepted Name",
+"sci": "Stachys hispida",
+"common": "hispid hedge nettle",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1732"
+},
+{
+"status": "Accepted Name",
+"sci": "Staphylea trifolia",
+"common": "bladdernut",
+"family": "Staphyleaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3019"
+},
+{
+"status": "Accepted Name",
+"sci": "Stellaria borealis ssp. borealis",
+"common": "boreal starwort, boreal stitchwort",
+"family": "Caryophyllaceae",
+"native": "Y",
+"url": "Plant.aspx?id=748"
+},
+{
+"status": "Accepted Name",
+"sci": "Stellaria longifolia",
+"common": "long-leaved starwort, long-leaved stitchwort",
+"family": "Caryophyllaceae",
+"native": "Y",
+"url": "Plant.aspx?id=749"
+},
+{
+"status": "Accepted Name",
+"sci": "Streptopus lanceolatus",
+"common": "rose twisted stalk, rose mandarin",
+"family": "Liliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1794"
+},
+{
+"status": "Accepted Name",
+"sci": "Stuckenia pectinata",
+"common": "Sago pondweed",
+"family": "Potamogetonaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2500"
+},
+{
+"status": "Accepted Name",
+"sci": "Subularia aquatica ssp. americana",
+"common": "American awlwort",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=622"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum cordifolium",
+"common": "heart-leaved aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=508"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum ericoides var. ericoides",
+"common": "heath aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=506"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum laeve var. laeve",
+"common": "smooth aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=467"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum lanceolatum var. lanceolatum",
+"common": "lance-leaved aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=452"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum lateriflorum",
+"common": "calico aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=425"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum novae-angliae",
+"common": "New England aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6960"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum pilosum var. pilosum",
+"common": "frostweed aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=429"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum pilosum var. pringlei",
+"common": "Pringle\u2019s aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=440"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum praealtum",
+"common": "willow-leaved aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6961"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum puniceum var. puniceum",
+"common": "purple-stemmed aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=428"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum tradescantii",
+"common": "Tradescant\u2019s aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=6962"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum undulatum",
+"common": "wavy-leaved aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=449"
+},
+{
+"status": "Accepted Name",
+"sci": "Symphyotrichum urophyllum",
+"common": "arrow-leaved aster",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=444"
+},
+{
+"status": "Accepted Name",
+"sci": "Symplocarpus foetidus",
+"common": "skunk cabbage",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=131"
+},
+{
+"status": "Accepted Name",
+"sci": "Taxus canadensis",
+"common": "Canada yew, American yew",
+"family": "Taxaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3026"
+},
+{
+"status": "Accepted Name",
+"sci": "Tephrosia virginiana",
+"common": "goat\u2019s rue",
+"family": "Fabaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6564"
+},
+{
+"status": "Accepted Name",
+"sci": "Teucrium canadense",
+"common": "American germander",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1723"
+},
+{
+"status": "Accepted Name",
+"sci": "Thalictrum dioicum",
+"common": "early meadow rue",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6284"
+},
+{
+"status": "Accepted Name",
+"sci": "Thalictrum pubescens",
+"common": "tall meadow rue",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2552"
+},
+{
+"status": "Accepted Name",
+"sci": "Thalictrum thalictroides",
+"common": "rue anemone",
+"family": "Ranunculaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2568"
+},
+{
+"status": "Accepted Name",
+"sci": "Thelypteris palustris var. pubescens",
+"common": "marsh fern",
+"family": "Thelypteridaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3031"
+},
+{
+"status": "Accepted Name",
+"sci": "Thuja occidentalis",
+"common": "northern white cedar, arbor vitae",
+"family": "Cupressaceae",
+"native": "Y",
+"url": "Plant.aspx?id=924"
+},
+{
+"status": "Accepted Name",
+"sci": "Tiarella stolonifera",
+"common": "foamflower",
+"family": "Saxifragaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2904"
+},
+{
+"status": "Accepted Name",
+"sci": "Tilia americana var. americana",
+"common": "American basswood",
+"family": "Malvaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3036"
+},
+{
+"status": "Accepted Name",
+"sci": "Torreyochloa pallida var. fernaldii",
+"common": "Fernald\u2019s false manna grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2274"
+},
+{
+"status": "Accepted Name",
+"sci": "Torreyochloa pallida var. pallida",
+"common": "pale false manna grass",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2275"
+},
+{
+"status": "Accepted Name",
+"sci": "Toxicodendron radicans ssp. negundo",
+"common": "midwestern poison ivy",
+"family": "Anacardiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6611"
+},
+{
+"status": "Accepted Name",
+"sci": "Toxicodendron radicans ssp. radicans",
+"common": "eastern poison ivy",
+"family": "Anacardiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6610"
+},
+{
+"status": "Accepted Name",
+"sci": "Toxicodendron vernix",
+"common": "poison sumac",
+"family": "Anacardiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=65"
+},
+{
+"status": "Accepted Name",
+"sci": "Trichophorum alpinum",
+"common": "lime-loving club sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1081"
+},
+{
+"status": "Accepted Name",
+"sci": "Trichophorum planifolium",
+"common": "woodland club sedge",
+"family": "Cyperaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1082"
+},
+{
+"status": "Accepted Name",
+"sci": "Trichostema dichotomum",
+"common": "common bluecurls",
+"family": "Lamiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1719"
+},
+{
+"status": "Accepted Name",
+"sci": "Tridens flavus var. flavus",
+"common": "purpletop",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2276"
+},
+{
+"status": "Accepted Name",
+"sci": "Trillium cernuum",
+"common": "nodding trillium",
+"family": "Melanthiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1801"
+},
+{
+"status": "Accepted Name",
+"sci": "Trillium erectum",
+"common": "purple trillium, stinking Benjamin",
+"family": "Melanthiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1812"
+},
+{
+"status": "Accepted Name",
+"sci": "Trillium grandiflorum",
+"common": "white trillium",
+"family": "Melanthiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1829"
+},
+{
+"status": "Accepted Name",
+"sci": "Trillium undulatum",
+"common": "painted trillium",
+"family": "Melanthiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6679"
+},
+{
+"status": "Accepted Name",
+"sci": "Triodanis perfoliata",
+"common": "common Venus\u2019s looking glass",
+"family": "Campanulaceae",
+"native": "Y",
+"url": "Plant.aspx?id=660"
+},
+{
+"status": "Accepted Name",
+"sci": "Triosteum aurantiacum",
+"common": "orange-fruited horse gentian",
+"family": "Caprifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=701"
+},
+{
+"status": "Accepted Name",
+"sci": "Triosteum perfoliatum",
+"common": "perfoliate-leaved horse gentian",
+"family": "Caprifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=700"
+},
+{
+"status": "Accepted Name",
+"sci": "Triphora trianthophoros ssp. trianthophoros",
+"common": "three birds orchid",
+"family": "Orchidaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6656"
+},
+{
+"status": "Accepted Name",
+"sci": "Tsuga canadensis",
+"common": "eastern hemlock",
+"family": "Pinaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2085"
+},
+{
+"status": "Accepted Name",
+"sci": "Turritis glabra",
+"common": "tower mustard",
+"family": "Brassicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=608"
+},
+{
+"status": "Accepted Name",
+"sci": "Typha angustifolia",
+"common": "narrow-leaved cattail",
+"family": "Typhaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3042"
+},
+{
+"status": "Accepted Name",
+"sci": "Typha latifolia",
+"common": "wide-leaved cattail",
+"family": "Typhaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3043"
+},
+{
+"status": "Accepted Name",
+"sci": "Ulmus americana",
+"common": "American elm",
+"family": "Ulmaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3050"
+},
+{
+"status": "Accepted Name",
+"sci": "Ulmus rubra",
+"common": "slippery elm",
+"family": "Ulmaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3049"
+},
+{
+"status": "Accepted Name",
+"sci": "Ulmus thomasii",
+"common": "rock elm",
+"family": "Ulmaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3047"
+},
+{
+"status": "Accepted Name",
+"sci": "Urtica gracilis ssp. gracilis",
+"common": "American stinging nettle",
+"family": "Urticaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3053"
+},
+{
+"status": "Accepted Name",
+"sci": "Utricularia vulgaris ssp. macrorhiza",
+"common": "greater bladderwort",
+"family": "Lentibulariaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1792"
+},
+{
+"status": "Accepted Name",
+"sci": "Uvularia grandiflora",
+"common": "large-flowered bellwort",
+"family": "Colchicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1841"
+},
+{
+"status": "Accepted Name",
+"sci": "Uvularia perfoliata",
+"common": "perfoliate bellwort",
+"family": "Colchicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1852"
+},
+{
+"status": "Accepted Name",
+"sci": "Uvularia sessilifolia",
+"common": "wild oats, sessile-leaved bellwort",
+"family": "Colchicaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6677"
+},
+{
+"status": "Accepted Name",
+"sci": "Vaccinium angustifolium",
+"common": "common lowbush blueberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6470"
+},
+{
+"status": "Accepted Name",
+"sci": "Vaccinium corymbosum",
+"common": "highbush blueberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6472"
+},
+{
+"status": "Accepted Name",
+"sci": "Vaccinium macrocarpon",
+"common": "cranberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1305"
+},
+{
+"status": "Accepted Name",
+"sci": "Vaccinium oxycoccos",
+"common": "small cranberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1321"
+},
+{
+"status": "Accepted Name",
+"sci": "Vaccinium pallidum",
+"common": "hillside blueberry",
+"family": "Ericaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1320"
+},
+{
+"status": "Accepted Name",
+"sci": "Valeriana uliginosa",
+"common": "marsh valerian, swamp valerian",
+"family": "Caprifoliaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3064"
+},
+{
+"status": "Accepted Name",
+"sci": "Vallisneria americana",
+"common": "water celery, tape grass",
+"family": "Hydrocharitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1596"
+},
+{
+"status": "Accepted Name",
+"sci": "Veratrum viride",
+"common": "false hellebore, Indian corn lily",
+"family": "Melanthiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1809"
+},
+{
+"status": "Accepted Name",
+"sci": "Verbena hastata",
+"common": "blue vervain",
+"family": "Verbenaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6910"
+},
+{
+"status": "Accepted Name",
+"sci": "Verbena simplex",
+"common": "narrow-leaved vervain",
+"family": "Verbenaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3070"
+},
+{
+"status": "Accepted Name",
+"sci": "Verbena urticifolia",
+"common": "white vervain",
+"family": "Verbenaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3071"
+},
+{
+"status": "Accepted Name",
+"sci": "Veronica americana",
+"common": "American brooklime",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2912"
+},
+{
+"status": "Accepted Name",
+"sci": "Veronica catenata",
+"common": "chained speedwell",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6840"
+},
+{
+"status": "Accepted Name",
+"sci": "Veronica scutellata",
+"common": "marsh speedwell",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2911"
+},
+{
+"status": "Accepted Name",
+"sci": "Veronicastrum virginicum",
+"common": "Culver\u2019s root",
+"family": "Plantaginaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2983"
+},
+{
+"status": "Accepted Name",
+"sci": "Viburnum acerifolium",
+"common": "maple-leaved viburnum",
+"family": "Viburnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=699"
+},
+{
+"status": "Accepted Name",
+"sci": "Viburnum dentatum var. lucidum",
+"common": "smooth arrowwood",
+"family": "Viburnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=714"
+},
+{
+"status": "Accepted Name",
+"sci": "Viburnum lantanoides",
+"common": "hobblebush",
+"family": "Viburnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=726"
+},
+{
+"status": "Accepted Name",
+"sci": "Viburnum lentago",
+"common": "nannyberry",
+"family": "Viburnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=725"
+},
+{
+"status": "Accepted Name",
+"sci": "Viburnum opulus var. americanum",
+"common": "highbush cranberry",
+"family": "Viburnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=721"
+},
+{
+"status": "Accepted Name",
+"sci": "Viburnum rafinesqueanum",
+"common": "downy arrowwood",
+"family": "Viburnaceae",
+"native": "Y",
+"url": "Plant.aspx?id=724"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola affinis",
+"common": "LeConte\u2019s violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6399"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola blanda",
+"common": "sweet white violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6389"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola canadensis",
+"common": "Canada violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3079"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola eriocarpa",
+"common": "smoothish yellow violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6382"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola fimbriatula",
+"common": "northern downy violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6405"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola labradorica",
+"common": "American dog violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6388"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola lanceolata",
+"common": "lance-leaved violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3081"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola minuscula",
+"common": "smooth white violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3082"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola nephrophylla",
+"common": "northern bog violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6387"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola palmata var. triloba",
+"common": "three-lobed violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3110"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola pubescens",
+"common": "downy yellow violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6386"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola renifolia",
+"common": "kidney-leaved violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3089"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola rostrata",
+"common": "long-spurred violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3091"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola rotundifolia",
+"common": "early yellow violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3092"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola selkirkii",
+"common": "Selkirk\u2019s violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3094"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola septentrionalis",
+"common": "northern blue violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3095"
+},
+{
+"status": "Accepted Name",
+"sci": "Viola sororia",
+"common": "common blue violet",
+"family": "Violaceae",
+"native": "Y",
+"url": "Plant.aspx?id=6381"
+},
+{
+"status": "Accepted Name",
+"sci": "Vitis aestivalis",
+"common": "summer grape",
+"family": "Vitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3121"
+},
+{
+"status": "Accepted Name",
+"sci": "Vitis labrusca",
+"common": "fox grape",
+"family": "Vitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3116"
+},
+{
+"status": "Accepted Name",
+"sci": "Vitis labrusca \u00d7 V. riparia = V. \u00d7novae-angliae",
+"common": "New England grape",
+"family": "Vitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3119"
+},
+{
+"status": "Accepted Name",
+"sci": "Vitis riparia",
+"common": "river grape, frost grape",
+"family": "Vitaceae",
+"native": "Y",
+"url": "Plant.aspx?id=3123"
+},
+{
+"status": "Accepted Name",
+"sci": "Wolffia columbiana",
+"common": "Colombian watermeal",
+"family": "Araceae",
+"native": "Y",
+"url": "Plant.aspx?id=1781"
+},
+{
+"status": "Accepted Name",
+"sci": "Woodsia ilvensis",
+"common": "rusty woodsia, rusty cliff fern",
+"family": "Woodsiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1275"
+},
+{
+"status": "Accepted Name",
+"sci": "Woodsia obtusa ssp. obtusa",
+"common": "blunt-lobed woodsia, blunt-lobed cliff fern",
+"family": "Woodsiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=1274"
+},
+{
+"status": "Accepted Name",
+"sci": "Xanthium strumarium var. canadense",
+"common": "Canada cocklebur",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=176"
+},
+{
+"status": "Accepted Name",
+"sci": "Xanthium strumarium var. glabratum",
+"common": "smoothish cocklebur",
+"family": "Asteraceae",
+"native": "Y",
+"url": "Plant.aspx?id=178"
+},
+{
+"status": "Accepted Name",
+"sci": "Zanthoxylum americanum",
+"common": "prickly ash",
+"family": "Rutaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2846"
+},
+{
+"status": "Accepted Name",
+"sci": "Zizania aquatica var. aquatica",
+"common": "southern wild rice",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2134"
+},
+{
+"status": "Accepted Name",
+"sci": "Zizania palustris var. palustris",
+"common": "northern wild rice",
+"family": "Poaceae",
+"native": "Y",
+"url": "Plant.aspx?id=2154"
+},
+{
+"status": "Accepted Name",
+"sci": "Zizia aurea",
+"common": "common golden Alexanders",
+"family": "Apiaceae",
+"native": "Y",
+"url": "Plant.aspx?id=117"
+}
+]
